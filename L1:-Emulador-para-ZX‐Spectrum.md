@@ -205,8 +205,11 @@ Una gran ventaja de trabajar con el emulador es que recuerda su estado, por lo q
 [![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
-* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
-* [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
+* [Ordenador ZX Spectrum](https://es.wikipedia.org/wiki/Sinclair_ZX_Spectrum) (Wikipedia) 
+* [Lenguaje BASIC](https://es.wikipedia.org/wiki/BASIC) (Wikipedia)  
+* [Emulador Retro Virtual Machine](https://www.retrovirtualmachine.org/)  
+* [ZX Spectrum en FPGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX%E2%80%90Spectrum#zx-spectrum). Sintetizado en la placa Alhambra-II con la Multimedia Shield
+  
 
 
 
