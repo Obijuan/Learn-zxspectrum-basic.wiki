@@ -114,5 +114,13 @@ Y se nos añade al escritorio, como teníamos originalmente:
 
 # Arrancando la máquina
 
+Arrancar la máquina virtual es **muy sencillo**. Sólo hay que situarse sobre la máquina y hacer **doble click** con el botón izquierdo del ratón. También podemos darle al botón derecho y pinchar en la opción **RUN**
+
+Al hacerlo se nos **abre una nueva ventana** con un monitor que inicialmente está apagado
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-01.png)  
+
+
+
 🚧 TODO 🚧
 
