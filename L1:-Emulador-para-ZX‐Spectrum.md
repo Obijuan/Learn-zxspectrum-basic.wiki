@@ -163,6 +163,11 @@ Pinchamos en el icono de la **televisión** en el panel superior:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-01.png) 
 
+Al hacernos se nos depliegan muchísimas opciones para configurar la pantalla:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-02.png)  
+
+
 
 
 
