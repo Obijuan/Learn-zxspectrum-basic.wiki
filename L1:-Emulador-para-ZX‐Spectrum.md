@@ -120,6 +120,10 @@ Al hacerlo se nos **abre una nueva ventana** con un monitor que inicialmente est
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-01.png)  
 
+Para encenderlo situamos el cursor dentro de la nueva ventana, y en la parte superior se desplegará automáticamente una **barra de herramientas**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-02.png)  
+
 
 
 🚧 TODO 🚧
