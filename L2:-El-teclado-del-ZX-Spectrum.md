@@ -51,7 +51,7 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
   - Caps shift --> Shift
   - Caps lock --> Bloq. Mayús
   - Extended Mode --> Alt gr
-  - Graph --> ´>´
+  - Graph --> `>`
   - `;` --> `ñ` (o Ctrl-O)
   - `\"` --> `´` (Ctrl-P)
   - 
