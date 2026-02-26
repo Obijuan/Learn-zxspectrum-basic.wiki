@@ -53,10 +53,12 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
   - Extended Mode --> Alt gr
   - Graph --> `>`  
   - Edit --> TAB
+  - Delete --> Del
   - `;` --> `ñ` (o Ctrl-O)  
   - `\"` --> `´` (Ctrl-P)  
   - `,` --> `,`  
   - `.` --> `.`  
+
 
 
 
