@@ -133,5 +133,9 @@ Pinchamos en el **botón de encendido** de la barra de herramientas, que está s
 
 Debido a esto, si ahora cerramos la máquina y la volvemos a abrir, **Ya no es necesario encenderla**. Nos aparecerá directamente en estado de reset, que es como la hemos dejado la última vez
 
+# Reiniciando la máquina
+
+
+
 🚧 TODO 🚧
 
