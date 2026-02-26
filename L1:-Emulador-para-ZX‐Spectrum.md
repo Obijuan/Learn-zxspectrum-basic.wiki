@@ -10,6 +10,7 @@
 * [Arranque](#arranque)  
 * [Creando máquinas virtuales: ZX Spectrum+](#creando-m%C3%A1quinas-virtuales-zx-spectrum)  
 * [Borrando máquinas](#borrando-m%C3%A1quinas)  
+* [Añadiendo máquinas ya creadas](#a%C3%B1adiendo-m%C3%A1quinas-ya-creadas)  
 
 🚧 TODO 🚧
 
