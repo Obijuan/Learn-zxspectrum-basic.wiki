@@ -146,6 +146,15 @@ Si lo apretamos, la máquina se apaga y pasa a tener color **rojo**:
 
 Si lo volvemos a apretar, la máquina arranca desde su estado inicial
 
+Otra forma de reiniciar la máquina es directamente forzando un **reset**. Es como si apretásemos el **botón de reset** del espectrum. Supongamos que hemos apretado primero la tecla `P` (y por ello nos aparece en la parte inferior el texto PRINT). Hacemos un reset apretando el botón indicado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-03.png)   
+
+Al hacerse se vuelve al estado inicial. En la parte superior derecha nos aparece un mensaje indicando que se ha hecho un reset
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-04.png)  
+
+
 
 🚧 TODO 🚧
 
