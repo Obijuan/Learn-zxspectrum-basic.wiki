@@ -19,6 +19,7 @@
 * [Arrancando la máquina](#arrancando-la-m%C3%A1quina)  
 * [Reiniciando la máquina](#reiniciando-la-m%C3%A1quina)  
 * [Configurando la pantalla](#configurando-la-pantalla)  
+* [Conclusiones](#conclusiones)  
 
 🚧 TODO 🚧
 
