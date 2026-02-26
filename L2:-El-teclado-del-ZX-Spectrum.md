@@ -40,6 +40,9 @@ Volviendo a apretar en ese mismo icono la ventana vuelve a su tamaño anterior
 
 # Teclado de referencia
 
+🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-04.png)  
 
 
 🚧 TODO 🚧  
