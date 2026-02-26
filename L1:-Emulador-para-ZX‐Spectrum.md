@@ -32,7 +32,9 @@ Nos descargamos el fichero `RetroVirtualMachine.2.1.20.Linux.x64.deb` y lo insta
 ```bash
 dpkg -i RetroVirtualMachine.2.1.20.Linux.x64.deb
 ```
+# Arranque
 
+Para ejecutarlo ejecutamos `RetroVirtualMachine` en la línea de comandos, o bien buscamos **RetroVirtual** en el buscador de aplicaciones de la parte superior izquierda de Ubuntu
 
 
 
