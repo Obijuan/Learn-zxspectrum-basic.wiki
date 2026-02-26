@@ -191,5 +191,9 @@ Esta es la imagen que dejamos grabada en el fichero `zx-spectrum+.rvm` (y subida
 
 # Conclusiones
 
+Ya sabemos cómo crear nuestra **máquina virtual** de tipo **ZX Spectrum+**, y dejarla lista para trabajar con ella. El emulador que estamos usando es el **Retro Virutal Machine**
+
+Una gran ventaja de trabajar con el emulador es que recuerda su estado, por lo que podemos dejar un programa a medias, o un juego. Al abrir la máquina continuamos desde donde lo dejamos
+
 🚧 TODO 🚧
 
