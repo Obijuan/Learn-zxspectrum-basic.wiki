@@ -8,7 +8,7 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Instalación](#instalaci%C3%B3n)  
 * [Arranque](#arranque)  
-* [Creando máquinas virtuales](#creando-m%C3%A1quinas-virtuales-spectrum)  
+* [Creando máquinas virtuales: ZX Spectrum+](#creando-m%C3%A1quinas-virtuales-zx-spectrum)  
 
 🚧 TODO 🚧
 
