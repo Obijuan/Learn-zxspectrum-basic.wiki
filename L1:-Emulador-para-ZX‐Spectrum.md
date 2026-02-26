@@ -210,6 +210,7 @@ Una gran ventaja de trabajar con el emulador es que recuerda su estado, por lo q
 * [Lenguaje BASIC](https://es.wikipedia.org/wiki/BASIC) (Wikipedia)  
 * [Emulador Retro Virtual Machine](https://www.retrovirtualmachine.org/)  
 * [ZX Spectrum en FPGA](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/ZX%E2%80%90Spectrum#zx-spectrum). Sintetizado en la placa Alhambra-II con la Multimedia Shield
+* [Learn ZX Spectrum ASM](https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki). Mis notas y cursos realizados sobre la programación en ASM del Z80 y el Spectrum
   
 
 
