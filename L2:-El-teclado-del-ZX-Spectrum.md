@@ -47,9 +47,7 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 🚧 TODO 🚧  
 
 * Mapeo de teclas directas
-  - Caps lock --> Bloq. Mayús
   - Graph --> `>`  
-  - Edit --> TAB
   - Delete --> Del
   - INV VIDEO --> `¡`
   - TRUE VIDEO --> `'`
