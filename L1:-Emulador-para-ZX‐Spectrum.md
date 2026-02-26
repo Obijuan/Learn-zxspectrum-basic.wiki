@@ -15,6 +15,11 @@ Vamos a aprender el [lenguaje BASIC](https://es.wikipedia.org/wiki/BASIC) del or
 
 La opción más códomo es esta última: utilizar un emulador. Hay muchos. Y todos muy buenos. El que he elegido para hacer este curso es el [Retro Virtual Machine](https://www.retrovirtualmachine.org/)  
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/Intro-01.png)  
+
+En esta primera sesión lo vamos a poner en marcha y dejarlo configurado
+
+
 
 
 🚧 TODO 🚧
