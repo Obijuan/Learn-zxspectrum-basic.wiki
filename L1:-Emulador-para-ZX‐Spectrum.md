@@ -101,7 +101,9 @@ En cualquier momento podemos añadir a nuestro escritorio **máquinas previament
 
 Entramos en el **Menú** y pinchamos en **Open Machine...**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-open-01.png)  
 
+Ahora seleccionamos el archivo **.rvm** con la máquina que queremos añadir
 
 🚧 TODO 🚧
 
