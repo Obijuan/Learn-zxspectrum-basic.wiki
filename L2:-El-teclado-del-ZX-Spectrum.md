@@ -31,6 +31,14 @@ La pantalla del spectrum se hace pequeña y se despliega en la esquina superior 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-02.png)  
 
+Si apretamos en este **icono** de la parte superior derecha, la ventana se **maximiza** y podemos ver mejor el teclado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-03.png) 
+
+Volviendo a apretar en ese mismo icono la ventana vuelve a su tamaño anterior
+
+# Teclado de referencia
+
 
 
 🚧 TODO 🚧  
