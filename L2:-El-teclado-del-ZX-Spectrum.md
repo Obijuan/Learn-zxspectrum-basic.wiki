@@ -17,5 +17,11 @@ Antes de empezar a **programar** el ZX Spectrum en **BASIC** hay que **dominar s
 
 Si estamos trabajando con un **Spectrum real**, esto no es un problema ya que en su teclado se pueden leer las instrucciones asociadas a cada tecla. Sin embargo, si estamos en **un emulador** que se ejecuta en **nuestro propio ordenador**, esto es un problema. Nuestro ordenador tiene un teclado QUE **NO** es el del spectrum, y por tanto no sabemos qué instrucción BASIC se corresponde con cada tecla
 
+Para programa el spectrum tenemos que conocer **este mapeo** entre las teclas de nuestro ordenador y el propio Spectrum. Y también la **terminología** utiliza
+
+# Acceso al teclado desde Retro Virtual Machine
+
+
+
 🚧 TODO 🚧  
 
