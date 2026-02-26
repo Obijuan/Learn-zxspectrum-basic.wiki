@@ -93,8 +93,6 @@ Ahora ya nos aparece la nueva máquina creada, dentro del **escritorio** de Retr
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-07.png)  
 
-🚧 DEBUG 🚧
-
 Podemos crear todas las máquinas que queramos, y de cualquier tipo. Sólo hay que tener la precaución de que **para este curso**, la máquina que usaremos el el **ZX SPECTRUM+ (En inglés)**
 
 # Borrando máquinas
@@ -120,6 +118,10 @@ Ahora seleccionamos el archivo **.rvm** con la máquina que queremos añadir
 Y se nos añade al escritorio, como teníamos originalmente:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-open-03.png)  
+
+En el repositorio de este curso puedes encontrar la **máquina ZX Spectrum+** ya creada y configurada para trabajar. Bájate este fichero: [zx-spectrum+.rvm](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/Machines/zx-spectrum%2B.rvm?raw=true) y añade la máquina al escritorio, como hemos visto
+
+🚧 DEBUG 🚧
 
 # Arrancando la máquina
 
