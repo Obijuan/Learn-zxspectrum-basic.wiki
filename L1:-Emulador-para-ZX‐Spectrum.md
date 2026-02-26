@@ -3,7 +3,10 @@
 # L1: Emulador para ZX-Spectrum
 
 * **Objetivos de la sesión**: 
-  * 🚧 TODO 🚧
+  * Poner el marcha el emulador de zx-spectrum: **Retro Virtual Machine**
+  * Crear una máquina virtual de tipo ZX-Spectrum+
+  * Añadir/quitar máquinas al escritorio de Retro Virtual Machine
+  * Configurar la pantalla
 
 # Contenido
 
