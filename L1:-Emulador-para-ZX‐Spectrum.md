@@ -13,6 +13,7 @@
 * [Añadiendo máquinas ya creadas](#a%C3%B1adiendo-m%C3%A1quinas-ya-creadas)  
 * [Arrancando la máquina](#arrancando-la-m%C3%A1quina)  
 * [Reiniciando la máquina](#reiniciando-la-m%C3%A1quina)  
+* [Configurando la pantalla](#configurando-la-pantalla)  
 
 🚧 TODO 🚧
 
