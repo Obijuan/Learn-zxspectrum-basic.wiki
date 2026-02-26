@@ -83,6 +83,7 @@ Ahora ya nos aparece la nueva máquina creada, dentro del escritorio de Retro Vi
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-07.png)  
 
+Podemos crear todas las máquinas que queramos, y de los tipos que queramos. Sólo hay que tener la precaución de que **para este curso**, la máquina que usaremos el el **ZX SPECTRUM+ (En inglés)**
 
 🚧 TODO 🚧
 
