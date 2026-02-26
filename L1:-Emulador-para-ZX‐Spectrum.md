@@ -105,5 +105,12 @@ Entramos en el **Menú** y pinchamos en **Open Machine...**
 
 Ahora seleccionamos el archivo **.rvm** con la máquina que queremos añadir
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-open-02.png)  
+
+Y se nos añade al escritorio, como teníamos originalmente:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-open-03.png)  
+
+
 🚧 TODO 🚧
 
