@@ -75,6 +75,10 @@ Por último seleccionamos **el modelo**. El que vamos a usar es el **ZX Spectrum
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-05.png)  
 
+Pinchamos en el botón **Create**. Se nos abre un explorar de ficheros para **grabar** la máquina actual. El nombre que le he puesto es **zx-spectrum+.rvm**. La **extensión .rvm** es la que utiliza la aplicación para reconocer que se trata de una **máquina**. ¡NO LA CAMBIES!
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-06.png)  
+
 
 
 🚧 TODO 🚧
