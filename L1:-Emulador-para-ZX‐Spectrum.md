@@ -91,11 +91,11 @@ Pinchamos en el botón **Create**. Se nos abre un explorar de ficheros para **gr
 
 Ahora ya nos aparece la nueva máquina creada, dentro del **escritorio** de Retro Virtual machine
 
-🚧 DEBUG 🚧
-
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-07.png)  
 
-Podemos crear todas las máquinas que queramos, y de los tipos que queramos. Sólo hay que tener la precaución de que **para este curso**, la máquina que usaremos el el **ZX SPECTRUM+ (En inglés)**
+🚧 DEBUG 🚧
+
+Podemos crear todas las máquinas que queramos, y de cualquier tipo. Sólo hay que tener la precaución de que **para este curso**, la máquina que usaremos el el **ZX SPECTRUM+ (En inglés)**
 
 # Borrando máquinas
 
