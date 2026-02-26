@@ -10,6 +10,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Acceso al teclado desde el emulador](#acceso-al-teclado-desde-el-emulador)  
+* [Teclado de referencia](#teclado-de-referencia)  
 
 🚧 TODO 🚧  
 
