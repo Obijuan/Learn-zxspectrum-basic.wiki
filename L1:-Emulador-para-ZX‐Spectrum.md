@@ -215,5 +215,3 @@ Una gran ventaja de trabajar con el emulador es que recuerda su estado, por lo q
 
 
 
-🚧 TODO 🚧
-
