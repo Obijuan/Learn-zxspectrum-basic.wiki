@@ -154,6 +154,13 @@ Al hacerse se vuelve al estado inicial. En la parte superior derecha nos aparece
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-04.png)  
 
+# Configurando la pantalla
+
+El aspecto visual de nuestra máquina lo podemos modificar. Por defecto aparece el spectrum conectado a un monitor CRT, donde se puede apreciar el "parpadeo" típico de estos monitores retro. Lo vamos a cambiar para tener una pantalla con colores más vivos y sin que se muestre el monitor
+
+Pinchamos en el icono indicado en el panel superior:
+
+
 
 
 🚧 TODO 🚧
