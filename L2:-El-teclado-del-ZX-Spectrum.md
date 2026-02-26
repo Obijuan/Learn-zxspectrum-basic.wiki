@@ -48,6 +48,10 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 
 * Mapeo de teclas directas
   - Symbol Shift --> Ctrl
+  - Caps shift --> Shift
+  - Caps lock --> Bloq. Mayús
+  - Extended Mode --> Alt gr
+  - 
 
 
 
