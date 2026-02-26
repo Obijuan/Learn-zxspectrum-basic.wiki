@@ -20,7 +20,15 @@ Si estamos trabajando con un **Spectrum real**, esto no es un problema ya que en
 
 Para programa el spectrum tenemos que conocer **este mapeo** entre las teclas de nuestro ordenador y el propio Spectrum. Y también la **terminología** utiliza
 
-# Acceso al teclado desde Retro Virtual Machine
+# Acceso al teclado desde el emulador
+
+Este curso es **muy práctico** por lo que iremos aprendiendo poco a poco, y practicando todo con el emulador. Así que lo primero es **abrir el emulador**, que ya tenemos configurado en la [sesión L1](https://github.com/Obijuan/Learn-zxspectrum-basic/wiki/L1:-Emulador-para-ZX%E2%80%90Spectrum). Para **ver el teclado** pinchamos en este icono de la barra de herramientas:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-01.png)  
+
+La pantalla del spectrum se hace pequeña y se despliega en la esquina superior izquierda el **teclado de ZX Spectrum+**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-02.png)  
 
 
 
