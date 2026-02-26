@@ -38,9 +38,17 @@ dpkg -i RetroVirtualMachine.2.1.20.Linux.x64.deb
 
 Una vez instalado el paquete Debian, tenemos acceso a RetroVirtual Machine como cualquier otra aplicación de escritorio. Desde ubuntu nos vamos a la parte superior izquierda y buscamos **RetroVirtual**...
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/retroVM-exec-01.png)  
 
+Pinchamos en el icono superior donde pone **Retro Virtual Machine**, y se nos abre la aplicación
 
-Para ejecutarlo ejecutamos `RetroVirtualMachine` en la línea de comandos, o bien buscamos **RetroVirtual** en el buscador de aplicaciones de la parte superior izquierda de Ubuntu
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/retroVM-exec-02.png)  
+
+Obtenemos el mismo resultado si ejecutamos desde la consola el comando `RetroVirtualMachine`. Esto es lo que aparece en la línea de comandos
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/retroVM-exec-03.png)  
+
+y a continuación se nos abre la aplicación (mismo pantallazo anterior)
 
 
 
