@@ -124,6 +124,9 @@ Para encenderlo situamos el cursor dentro de la nueva ventana, y en la parte sup
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-02.png)  
 
+Pinchamos en el **botón de encendido** de la barra de herramientas, que está situado justo en el extermo izquierdo. y ¡La máquina arranca!. Tenemos nuestro flamante ZX Spectrum+ funcionando!
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-03.png)  
 
 
 🚧 TODO 🚧
