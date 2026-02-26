@@ -136,6 +136,11 @@ Debido a esto, si ahora cerramos la máquina y la volvemos a abrir, **Ya no es n
 
 # Reiniciando la máquina
 
+El **reinicio** de la máquina se puede hacer de diferentes maneras. Por un lado podemos apretar el **botón de encendido/apagado**. Si tenemos la máquina encendida este botón aparecerá **en verde**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-01.png)  
+
+
 
 
 🚧 TODO 🚧
