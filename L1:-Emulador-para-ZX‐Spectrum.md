@@ -62,5 +62,11 @@ Se despliega el menú donde aparecen nuevas opciones. Pinchamos en **Create mach
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-02.png)  
 
+Nos aparecen todas las máquinas que se pueden emular. Seleccionamos el **ZX Spectrum** y pinchamos en **NEXT**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-03.png)  
+
+
+
 🚧 TODO 🚧
 
