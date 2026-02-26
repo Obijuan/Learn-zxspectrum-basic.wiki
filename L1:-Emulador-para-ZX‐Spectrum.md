@@ -85,5 +85,11 @@ Ahora ya nos aparece la nueva máquina creada, dentro del escritorio de Retro Vi
 
 Podemos crear todas las máquinas que queramos, y de los tipos que queramos. Sólo hay que tener la precaución de que **para este curso**, la máquina que usaremos el el **ZX SPECTRUM+ (En inglés)**
 
+# Borrando máquinas
+
+Igual que hemos creado una máquina, también las podemos **BORRAR**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-remove-01.png)  
+
 🚧 TODO 🚧
 
