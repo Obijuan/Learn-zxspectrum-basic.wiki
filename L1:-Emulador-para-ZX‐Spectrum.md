@@ -67,7 +67,7 @@ Nos aparecen todas las máquinas que se pueden emular. Seleccionamos el **ZX Spe
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-03.png)  
 
-Ahora seleccionamos el **tipo** de ZX Spetrum. En nuestro caso es el **ZX Specrum 48K**
+Ahora seleccionamos el **tipo** de ZX Spetrum. En nuestro caso es el **ZX Specrum 48K**. Luego pinchamos en **NEXT**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-04.png)  
 
