@@ -20,8 +20,9 @@
 * [Reiniciando la máquina](#reiniciando-la-m%C3%A1quina)  
 * [Configurando la pantalla](#configurando-la-pantalla)  
 * [Conclusiones](#conclusiones)  
-
-🚧 TODO 🚧
+* [Autor](#autor)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces) 
 
 # Introducción
 
