@@ -188,6 +188,7 @@ Así es como nos queda la **máquina configurada**, tras hacer un reset:
 
 Esta es la imagen que dejamos grabada en el fichero `zx-spectrum+.rvm` (y subida al repositorio). La configuración también se guarda con la máquina, por lo que a partir de ahora cada vez que la arranquemos nos aparecerá con ese aspecto
 
+# Conclusiones
 
 🚧 TODO 🚧
 
