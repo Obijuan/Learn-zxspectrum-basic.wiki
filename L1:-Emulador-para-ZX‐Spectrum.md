@@ -30,7 +30,7 @@ La opción más cómoda es esta última: utilizar un emulador. Hay muchos. Y tod
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/Intro-01.png)  
 
-En esta primera sesión lo vamos a poner en marcha y dejarlo configurado
+En esta primera sesión lo vamos a **poner en marcha** y dejarlo **configurado**
 
 # Instalación
 
