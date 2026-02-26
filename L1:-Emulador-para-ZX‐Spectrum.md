@@ -121,8 +121,6 @@ Y se nos añade al escritorio, como teníamos originalmente:
 
 En el repositorio de este curso puedes encontrar la **máquina ZX Spectrum+** ya creada y configurada para trabajar. Bájate este fichero: [zx-spectrum+.rvm](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/Machines/zx-spectrum%2B.rvm?raw=true) y añade la máquina al escritorio, como hemos visto
 
-🚧 DEBUG 🚧
-
 # Arrancando la máquina
 
 Arrancar la máquina virtual es **muy sencillo**. Sólo hay que situarse sobre la máquina y hacer **doble click** con el botón izquierdo del ratón. También podemos darle al botón derecho y pinchar en la opción **RUN**
@@ -166,7 +164,9 @@ Al hacerse se vuelve al estado inicial. En la parte superior derecha nos aparece
 
 # Configurando la pantalla
 
-El aspecto visual de nuestra máquina lo podemos modificar. Por defecto aparece el spectrum conectado a un monitor CRT, donde se puede apreciar el "parpadeo" típico de estos monitores retro. Lo vamos a cambiar para tener una pantalla con colores más vivos y sin que se muestre el monitor
+🚧 DEBUG 🚧
+
+El **aspecto visual** de nuestra máquina lo podemos modificar. Por defecto aparece el spectrum conectado a un monitor CRT, donde se puede apreciar el "parpadeo" típico de estos monitores retro. Lo vamos a cambiar para tener una pantalla con colores más vivos y sin que se muestre el monitor
 
 Pinchamos en el icono de la **televisión** en el panel superior:
 
