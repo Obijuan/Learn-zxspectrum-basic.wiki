@@ -63,8 +63,6 @@ y a continuación se nos abre la aplicación (mismo pantallazo anterior)
 
 # Creando máquinas virtuales: ZX Spectrum+
 
-🚧 DEBUG 🚧
-
 Lo primero que vamos a hacer es **crear** la **máquina virtual** que vamos a utilizar, que será un **ZX Spectrum+**. He elegido este porque fue el primer ordenador que tuve yo. Me lo compraron mis padres en el 1984, y justo el que acababa de salir era el ZX-Spectrum+. En el interior es exactamente igual que el ZX-Spectrum 48K, pero cambia la estética exterior: tiene un teclado negro más profesional que su antecesor, que tenía teclas de goma
 
 Para crearlo nos vamos al **menú** de la parte superior izquierda del Retro Virtual machine:
@@ -79,7 +77,9 @@ Nos aparecen todas las máquinas que se pueden emular. Seleccionamos el **ZX Spe
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-03.png)  
 
-Ahora seleccionamos el **tipo** de ZX Spetrum. En nuestro caso es el **ZX Specrum 48K**. Luego pinchamos en **NEXT**
+🚧 DEBUG 🚧
+
+Ahora seleccionamos el **tipo** de ZX Spectrum. En nuestro caso es el **ZX Specrum 48K**. Luego pinchamos en **NEXT**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-04.png)  
 
