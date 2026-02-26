@@ -129,7 +129,7 @@ Pinchamos en el **botón de encendido** de la barra de herramientas, que está s
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-run-03.png)  
 
 > [!IMPORTANT]  
-> ¡Información importante! La máquina guarda su estado cuando se cierra. Por ello, al arrancarla, NO EMPIEZA COMO SI LA HUBIESEMOS encendido, sino como la hemos dejado en la sesión anterior
+> ¡Información importante! La máquina **mantiene su estado** cuando se cierra. Por ello, al arrancarla, NO EMPIEZA COMO SI LA HUBIESEMOS encendido, sino como la hemos dejado en la sesión anterior
 
 Debido a esto, si ahora cerramos la máquina y la volvemos a abrir, **Ya no es necesario encenderla**. Nos aparecerá directamente en estado de reset, que es como la hemos dejado la última vez
 
