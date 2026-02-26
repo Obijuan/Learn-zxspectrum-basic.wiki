@@ -79,6 +79,9 @@ Pinchamos en el botón **Create**. Se nos abre un explorar de ficheros para **gr
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-06.png)  
 
+Ahora ya nos aparece la nueva máquina creada, dentro del escritorio de Retro Virtual machine
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-07.png)  
 
 
 🚧 TODO 🚧
