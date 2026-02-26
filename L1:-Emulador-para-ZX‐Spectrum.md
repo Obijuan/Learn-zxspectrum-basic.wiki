@@ -97,5 +97,11 @@ Nos aparece un menú contextual. Si pinchamos en **X CLOSE** la máquina desapar
 
 # Añadiendo máquinas ya creadas
 
+En cualquier momento podemos añadir a nuestro escritorio **máquinas previamente creadas**. Puedes ser máquinas creadas por nosotros o por otras personas. Simplemente hay que tener el fichero **.rvm** en nuestro ordenador y abrirlo desde el Retro Virtual Machine
+
+Entramos en el **Menú** y pinchamos en **Open Machine...**
+
+
+
 🚧 TODO 🚧
 
