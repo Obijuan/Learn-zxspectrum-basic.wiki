@@ -1,1 +1,4 @@
-Welcome to the Learn-zxspectrum-basic wiki!
+# BASIC para ZX-SPECTRUM
+
+Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum
+
