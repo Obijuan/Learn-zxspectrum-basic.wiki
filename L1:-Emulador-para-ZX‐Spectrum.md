@@ -87,9 +87,11 @@ Podemos crear todas las máquinas que queramos, y de los tipos que queramos. Só
 
 # Borrando máquinas
 
-Igual que hemos creado una máquina, también las podemos **BORRAR**
+Igual que hemos creado una máquina y la hemos añadido en nuestro **Desktop**, también la podemo **BORRAR**. Basta con situar el ratón encima de la máquina y pulsar el **botón derecho**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-remove-01.png)  
+
+Nos aparece un menú contextual. Si pinchamos en **X CLOSE** la máquina desaparece de nuestro escritorio. PERO el fichero que hemos creado NO SE BORRA. En cualquier momento lo podemos volver a añadir
 
 🚧 TODO 🚧
 
