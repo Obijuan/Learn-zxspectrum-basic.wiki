@@ -164,8 +164,6 @@ Al hacerse se vuelve al estado inicial. En la parte superior derecha nos aparece
 
 # Configurando la pantalla
 
-🚧 DEBUG 🚧
-
 El **aspecto visual** de nuestra máquina lo podemos modificar. Por defecto aparece el spectrum conectado a un **monitor CRT**, donde se puede apreciar el "parpadeo" típico de estos monitores retro. Lo vamos a cambiar para tener una pantalla con colores más vivos y sin que se muestre el monitor
 
 Pinchamos en el icono de la **televisión** en el panel superior:
@@ -176,7 +174,9 @@ Al hacernos se nos depliegan muchísimas opciones para configurar la pantalla:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-02.png)  
 
-Sólo vamos a cambiar 2 opciones. En el primer desplegable elegimos la opción **LCD-HDMI 240p**. Y un poco más abajo vamos a deshabilitar la opción **Overlay**
+🚧 DEBUG 🚧
+
+Sólo vamos a **cambiar 2 opciones**. En el primer desplegable elegimos la opción **LCD-HDMI 240p**. Y un poco más abajo vamos a deshabilitar la opción **Overlay**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-03.png)  
 
