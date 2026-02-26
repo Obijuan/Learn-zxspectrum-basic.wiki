@@ -42,7 +42,7 @@ Volviendo a apretar en ese mismo icono la ventana vuelve a su tamaño anterior
 
 Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emulador. Es la que utilizaremos de referncia para la nomenclatura de las teclas y su localización
 
-![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-04.png)  
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-zx%2B.svg)  
 
 🚧 TODO 🚧  
 
