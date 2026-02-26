@@ -19,6 +19,20 @@ La opción más códomo es esta última: utilizar un emulador. Hay muchos. Y tod
 
 En esta primera sesión lo vamos a poner en marcha y dejarlo configurado
 
+# Instalación
+
+Para instalar **RetroVirtualMachine** nos vamos a [la sección de descargas](https://www.retrovirtualmachine.org/download/)  y pinchamos en la máquina donde la queremos instalar. En mi caso tengo un **Linux Ubuntu 24.04.4 LTS**. Pincho en **Linux X64 .deb**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/Install-01.png)  
+
+La versión a instalar es la **V2.1.20**
+
+Nos descargamos el fichero `RetroVirtualMachine.2.1.20.Linux.x64.deb` y lo instalamos como un paquete Debian:
+
+```bash
+dpkg -i RetroVirtualMachine.2.1.20.Linux.x64.deb
+```
+
 
 
 
