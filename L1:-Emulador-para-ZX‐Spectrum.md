@@ -71,5 +71,11 @@ Ahora seleccionamos el **tipo** de ZX Spetrum. En nuestro caso es el **ZX Specru
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-04.png)  
 
+Por último seleccionamos **el modelo**. El que vamos a usar es el **ZX Spectrum+**. ¡OJO! Hay dos versiones, la normal y la que está en español. El primero que sacaron en españa fue el inglés, que es el que tuve yo, y es el que vamos a elegir. Es importante elegir exactamente este mismo modelo para poder **reutilizar** las imágenes generadas en este curso. No serán válidas para otra máquina distinta de esta. Por ello, NO elijas la que está en español
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-05.png)  
+
+
+
 🚧 TODO 🚧
 
