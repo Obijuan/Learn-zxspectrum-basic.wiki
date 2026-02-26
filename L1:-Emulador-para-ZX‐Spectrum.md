@@ -94,5 +94,7 @@ Igual que hemos creado una máquina y la hemos añadido en nuestro **Desktop**, 
 
 Nos aparece un menú contextual. Si pinchamos en **X CLOSE** la máquina desaparece de nuestro escritorio. PERO el fichero que hemos creado NO SE BORRA. En cualquier momento lo podemos volver a añadir
 
+# Añadiendo máquinas ya creadas
+
 🚧 TODO 🚧
 
