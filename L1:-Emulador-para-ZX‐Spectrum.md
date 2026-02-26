@@ -7,6 +7,7 @@
 
 * [Introducción](#introducci%C3%B3n)  
 * [Instalación](#instalaci%C3%B3n)  
+* [Arranque](#arranque)  
 
 🚧 TODO 🚧
 
