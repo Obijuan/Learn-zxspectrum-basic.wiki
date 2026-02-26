@@ -1,3 +1,5 @@
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/Portada.png)  
+
 # L1: Emulador para ZX-Spectrum
 
 * **Objetivos de la sesión**: 
