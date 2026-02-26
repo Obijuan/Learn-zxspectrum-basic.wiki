@@ -50,7 +50,17 @@ Obtenemos el mismo resultado si ejecutamos desde la consola el comando `RetroVir
 
 y a continuación se nos abre la aplicación (mismo pantallazo anterior)
 
+# Creando máquinas virtuales: Spectrum+
 
+Lo primero que vamos a hacer es **crear** la máquina virtual que vamos a utilizar, que será un **zx-spectrum+**. He elegido este porque fue el primer ordenador que tuve yo. Me lo compraron mis padres en el 1984, y justo el que acababa de salir era el ZX-Spectrum+. En el interior es exactamente igual que el ZX-Spectrum 48K, pero cambia la estética exterior: tiene un teclado negro más profesional que su antecesor, que tenía teclas de goma
+
+Para crearlo nos vamos al **menú** de la parte superior izquierda del Retro Virtual machine:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-01.png)  
+
+Se despliega el menú donde aparecen nuevas opciones. Pinchamos en **Create machine**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-creation-02.png)  
 
 🚧 TODO 🚧
 
