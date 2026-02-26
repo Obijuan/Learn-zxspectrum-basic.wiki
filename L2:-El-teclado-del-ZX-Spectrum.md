@@ -3,7 +3,7 @@
 
 # L2: El teclado del ZX Spectrum+
 
-* **Objetivos de la sesión**: 
+* **Objetivos de la sesión**:   
 🚧 TODO 🚧  
 
 # Contenido
