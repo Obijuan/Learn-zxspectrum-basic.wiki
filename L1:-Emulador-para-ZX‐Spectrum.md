@@ -167,8 +167,17 @@ Al hacernos se nos depliegan muchísimas opciones para configurar la pantalla:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-02.png)  
 
+Sólo vamos a cambiar 2 opciones. En el primer desplegable elegimos la opción **LCD-HDMI 240p**. Y un poco más abajo vamos a deshabilitar la opción **Overlay**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-03.png)  
 
+Volvemos a pinchar en el icono de la **televisión** para salir del menú
+
+Así es como nos queda la **máquina configurada**, tras hacer un reset:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-config-04.png)  
+
+Esta es la imagen que dejamos grabada en el fichero `zx-spectrum+.rvm` (y subida al repositorio). La configuración también se guarda con la máquina, por lo que a partir de ahora cada vez que la arranquemos nos aparecerá con ese aspecto
 
 
 🚧 TODO 🚧
