@@ -195,5 +195,20 @@ Ya sabemos cómo crear nuestra **máquina virtual** de tipo **ZX Spectrum+**, y 
 
 Una gran ventaja de trabajar con el emulador es que recuerda su estado, por lo que podemos dejar un programa a medias, o un juego. Al abrir la máquina continuamos desde donde lo dejamos
 
+# Autor  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
+
+# Licencia
+
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Enlaces
+* [Simulador RARs](https://github.com/TheThirdOne/rars): Simulador de RISC-V utilizado en este curso  
+* [Sesión L1: Terminales: De la pluma al terminal](https://github.com/Obijuan/Learn-computers/wiki/Terminales)   
+
+
+
 🚧 TODO 🚧
 
