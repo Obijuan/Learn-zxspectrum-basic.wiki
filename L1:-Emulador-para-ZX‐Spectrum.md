@@ -111,6 +111,7 @@ Y se nos añade al escritorio, como teníamos originalmente:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-open-03.png)  
 
+# Arrancando la máquina
 
 🚧 TODO 🚧
 
