@@ -140,7 +140,11 @@ El **reinicio** de la máquina se puede hacer de diferentes maneras. Por un lado
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-01.png)  
 
+Si lo apretamos, la máquina se apaga y pasa a tener color **rojo**:
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/zxspectrum-reinicio-02.png)  
+
+Si lo volvemos a apretar, la máquina arranca desde su estado inicial
 
 
 🚧 TODO 🚧
