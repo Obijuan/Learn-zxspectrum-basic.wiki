@@ -252,7 +252,7 @@ Para practicar, vamos a imprimir el número `-17528`. Utilizamos la instrucción
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-13.png)  
 
-
+## Menos por menos es más
 
  🚧 TODO 🚧  
 
