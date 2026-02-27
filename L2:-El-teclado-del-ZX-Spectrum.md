@@ -78,7 +78,13 @@ En cada tecla hay *5 elementos** que se pueden generar: Letra, símbolo, o palab
 
 # Acceso a todos los elementos de una tecla numérica
 
+Las teclas numéricas se comportan ligeramente diferentes. El número en ella indicados se imprime tanto en el modo `K` como en el modo `L`. Es decir, que estas teclas NO tienen asociada una palabra reservada directa
 
+El símbolo indicado a la izquierda del número, en la parte superior, se imprime sólo si estamos en el **modo gráfico**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/elementos-tecla-numerica.svg)  
+
+Por lo demás estas teclas se comportan igual que el resto
 
 # Modos de funcionamiento
 
