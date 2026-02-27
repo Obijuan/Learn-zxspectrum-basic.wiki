@@ -113,9 +113,11 @@ Por lo demás estas teclas se comportan igual que el resto
 
 # La instrucción PRINT
 
-Vamos a practicar con el teclado, para comprender los **modos de funcionamiento** y familiarizarnos con las combinaciones de teclas
+Comenzamos nuestro viaje por la programación en BASIC del ZX Spectrum. Lo primero que necesitamos es **practicar con el teclado**, para comprender los **modos de funcionamiento** y familiarizarnos con las combinaciones de teclas
 
-## Mostrando la instrucción PRINT
+Para ello vamos a introducir nuestra primera instrucción: **PRINT**, que nos permite mostrar información en la pantalla
+
+## Escribiendo la instrucción PRINT
 
 Aprovechamos para aprender nuestra primera instrucción: **PRINT**, que nos permite mostrar **valores numéricos** en la pantalla
 
