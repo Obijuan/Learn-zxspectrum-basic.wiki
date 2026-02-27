@@ -371,6 +371,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-13.png)  
 
+Como observamos con la operación 3, se pueden poner todos los paréntesis que se quieran, siempre y cuando haya tantos de apertura como de cierre, o de lo contrario se produce un error
+
+# Error de sintáxis en la expresión
+
  🚧 TODO 🚧  
 
 * Valor absoluto!
