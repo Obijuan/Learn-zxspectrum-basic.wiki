@@ -269,6 +269,7 @@ Se trata de una **instrucción válida**, que produce el resultado esperado de `
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-15.png)  
 
+## Imprimiendo el número ---39
 
  🚧 TODO 🚧  
 
