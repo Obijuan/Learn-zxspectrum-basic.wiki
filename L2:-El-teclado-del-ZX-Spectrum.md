@@ -117,6 +117,10 @@ Tras hacer un reset de la máquina, el intérprete se encuentra en el modo `K`, 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-01.png)  
 
+Si ahora apretamos la tecla `P`, aparece impresa la palabra reservada **PRINT** en la pantalla, y a la derecha el cursor parpadeante muestra la letra `L` para indicar que ahora está en modo letras
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-02.png)  
+
 
 
  🚧 TODO 🚧  
