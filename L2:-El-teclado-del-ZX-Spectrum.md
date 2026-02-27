@@ -290,11 +290,27 @@ Seguimos practicando con el teclado y la escritura de símbolos. Ahora vamos a r
 
 ## Sumando 1+1 
 
-Para realizar la operación `1+1` ejecutamos la instrucción `PRINT 1+1`, que nos devuelve el valor `2` en la pantalla
+Para realizar la operación `1+1` ejecutamos la instrucción `PRINT 1+1`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-01.png)  
+
+Nos devuelve el valor `2` en la pantalla
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-02.png)  
+
+## Sumando numeros más grandes
+
+Ejecutamos la instrucción `PRINT 12345+67890`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-03.png)  
+
+Obtenemos el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-04.png)  
 
  🚧 TODO 🚧  
 
-* suma: 12345 + 67890 (Numeros grandes)
+
 * Suman numeros de diferente signo: 6-10
 * Productos
 * Paréntesis!
