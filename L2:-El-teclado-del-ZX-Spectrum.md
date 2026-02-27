@@ -36,6 +36,7 @@
 * [Multiplicaciones](#multiplicaciones)  
   * [Operación 2*3](#operaci%C3%B3n-23)  
   * [Otras operaciones](#otras-operaciones)  
+* [Poniendo paréntesis](#poni%C3%A9ndo-par%C3%A9ntesis)  
 
 
 
