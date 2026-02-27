@@ -310,7 +310,7 @@ Obtenemos el resultado:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-04.png)  
 
-## Sumandos números con signo
+## Sumando números con signo
 
 Las restas en realidad son también sumas, pero lo que se suma es el inverso del número. Por eso no hace falta poner el signo + si el segundo operando es negativo. Como ejemplo vamos a probar la instrucción `PRINT 6-10`
 
