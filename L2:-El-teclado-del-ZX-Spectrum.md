@@ -199,6 +199,13 @@ y ahora pulsamos **ENTER**
 
 Se imprime el **número 2** debajo del número 1. Decimos que el `2` está una línea por debajo de `1`. En la parte inferior aparece el mismo mensaje de confirmación de que la instrucción se ha **ejecutado correctamente**: `0 OK, 0:1`
 
+La instrucción `PRINT`, por defecto, imprime el número en una línea nueva
+
+En **esta animación** se muestra el funcionamiento
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-06.gif)  
+
+
  🚧 TODO 🚧  
 
 
