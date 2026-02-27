@@ -158,6 +158,24 @@ En esta **animación** se escribe la instrucción **PRINT** y luego se borra
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-07.gif)  
 
+## Imprimiendo el número 1
+
+Ya estamos listos para **ejecutar nuestra primera instrucción**. Queremos imprimir en la pantalla el **número 1**. Para ello usamos la instrucción `PRINT 1`
+
+Lo primero que hacemos es mostrar la instrucción **PRINT** pulsando la tecla `P` en el modo `K`, como ya sabemos. A continuación pulsamos la tecla `1`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-01.png)  
+
+Para **EJECUTAR** esta instrucción apretamos la tecla **ENTER**. Nos aparece el número 1 en la esquina superior izquierda de la pantalla
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-02.png)  
+
+En la parte inferior vemos el mensaje `0 OK, 0:1`. Nos indique el comando introducido se ha ejecutado correctamente. Aunque en este modo NO vemos el cursor, estamos nuevamente en el modo `K`
+
+En **esta animación** lo vemos en funcionamiento
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-03.gif)  
+
  🚧 TODO 🚧  
 
 
