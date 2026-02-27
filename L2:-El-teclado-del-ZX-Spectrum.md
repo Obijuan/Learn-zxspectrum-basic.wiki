@@ -259,6 +259,15 @@ Para practicar, vamos a imprimir el número `-17528`. Utilizamos la instrucción
 
 ## Menos por menos es más
 
+Cuando colocamos el signo `-` delante de un número, en realidad lo que estamos es multiplicándolo por **-1**. Es decir, lo estamos convirtiendo en **su inverso** con respecto a la suma. Si aplicamos dos signos menos, uno a continuación del otro, en realidad lo que obtenemos es el número **positivo**
+
+Vamos a probar la instrucción `PRINT --1`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-14.png)  
+
+Se trata de una **instrucción válida**, que produce el resultado esperado de `1`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-15.png)  
 
 
  🚧 TODO 🚧  
