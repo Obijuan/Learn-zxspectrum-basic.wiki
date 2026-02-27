@@ -125,7 +125,11 @@ Si ahora apretamos la tecla `P`, aparece impresa la palabra reservada **PRINT** 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-02.png)  
 
-Si volvemos a apretar la tecla `P`, nos aparece la letra `p`, en minúsculas. NO vuelve a salir otro PRINT porque estamos ahora en el modo letras
+¡Hemos impreso nuestra primera INSTRUCCIÓN!
+
+## Imprimiendo una letra
+
+Si ahora volvemos a apretar la tecla `P`, nos aparece la letra `p`, en minúsculas. NO vuelve a salir otro PRINT porque estamos ahora en el modo letras
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-03.png)  
 
