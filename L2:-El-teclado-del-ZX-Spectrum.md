@@ -30,6 +30,7 @@
   * [Menos por menos es más](#menos-por-menos-es-m%C3%A1s)  
   * [Imprimiendo el número ---39](#imprimiendo-el-n%C3%BAmero----39)  
 * [Sumando números](#sumando-n%C3%BAmeros)  
+  * [Sumando 1+1](#sumando-11)  
 
 
 
