@@ -376,10 +376,24 @@ Como observamos con la operación 3, se pueden poner todos los paréntesis que s
 
 # Error de sintáxis en la expresión
 
+Puede ocurrir que al escribir un comando cometamos un error de sintásis, y se genere una **expresión incorrecta**. Un caso típico es cuando el número de paréntesis de apertura es diferente a los de cierres
+
+Como ejemplo vamos a probar esta **instrucción incorrecta**: `PRINT ((2+3)`. Es incorrecta porque falta un paréntesis de cierror (o sobra uno de apertura). Al pulsar **ENTER** el intérprete detecta el error y muestra el carácter `?` parpadeando junto al lugar donde se ha encontrado el error:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/error-01.png)  
+
+Si volvemos a pulsar ENTER el error persiste. Hasta que no se resuelva no se procesa la instrucción
+
+En esta **animación** lo vemos en funcionamiento
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/error-02.gif)  
+
+Se produce el error al darle al ENTER. Luego se corrige y la instrucción se ejecuta correctamente
+
+# Instrucción ABS: Obteniendo el valor absoluto
+
  🚧 TODO 🚧  
 
-* Valor absoluto!
-* Errores!
 * Instrucción REM para practicar!!!
 
 
