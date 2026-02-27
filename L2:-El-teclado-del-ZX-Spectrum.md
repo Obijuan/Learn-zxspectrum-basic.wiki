@@ -245,6 +245,8 @@ Lo vemos en **esta animación**:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-12.gif)  
 
+## Imprimiendo un número negativo grande
+
  🚧 TODO 🚧  
 
 
