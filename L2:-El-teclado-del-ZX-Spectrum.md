@@ -393,6 +393,18 @@ Se produce el error al darle al ENTER. Luego se corrige y la instrucción se eje
 
 # Instrucción ABS: Obteniendo el valor absoluto
 
+La instrucción **ABS** es la función matemática de obtención del **valor absoluto**. Se encuentra en la tecla `G`, y para obtenerla es preciso pasar al **modo extendido**, pulsando la tecla **ALT GR** en el PC
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-g-abs.svg)  
+
+Para calcular el valor absoluto del valor `-10` utlizamos la instrucción `PRINT ABS -10`. Para obtenerla hay que apretar las siguientes teclas: `P`, `ALT-GR`, `G`, `CONTROL`-`J`, `1` y `0`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-01.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-02.png)  
+
  🚧 TODO 🚧  
 
 * Instrucción REM para practicar!!!
