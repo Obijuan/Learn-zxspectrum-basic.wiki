@@ -67,6 +67,8 @@ En esta tabla se resumen las teclas
 |  `;`               | `ñ`          | También Ctrl-O |
 |  `"`               | `´`          | También Ctrl-P |
 
+## Acceso a todos los elementos de una tecla
+
 🚧 TODO 🚧  
 * Modos de funcionamiento
   - K: Keyword: Escritura de instrucción
