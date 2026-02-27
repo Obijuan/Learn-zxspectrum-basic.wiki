@@ -42,6 +42,7 @@
 * [Error de sintáxis en la expresión](#error-de-sint%C3%A1xis-en-la-expresi%C3%B3n)  
 * [Instrucción ABS: Obteniendo el valor absoluto](#instrucci%C3%B3n-abs-obteniendo-el-valor-absoluto)  
 * [Instrucción REM: Escribiendo mensajes, símbolos e instrucciones](#instrucci%C3%B3n-rem-escribiendo-mensajes-s%C3%ADmbolos-e-instrucciones)  
+* [Resumen de instrucciones y símbolos dominados](#resumen-de-instrucciones-y-s%C3%ADmbolos-dominados)   
 * [Conclusiones](#conclusiones)  
 * [Autor](#autor)  
 * [Licencia](#licencia)
