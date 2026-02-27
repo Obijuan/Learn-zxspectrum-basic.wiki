@@ -16,7 +16,7 @@
 * [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
 * [Acceso a todos los elementos de una tecla numérica](#acceso-a-todos-los-elementos-de-una-tecla-num%C3%A9rica)  
 * [La instrucción PRINT](#la-instrucci%C3%B3n-print)  
-  * [Mostrando la instrucción PRINT](#mostrando-la-instrucci%C3%B3n-print)  
+  * [Escribiendo la instrucción PRINT](#escribiendo-la-instrucci%C3%B3n-print)  
   * [Tecleando una letra](#tecleando-una-letra)  
   * [Borrando una letra](#borrando-una-letra)  
   * [Borrando una instrucción](#borrando-una-instrucci%C3%B3n)  
