@@ -75,6 +75,10 @@ En cada tecla hay *5 elementos** que se pueden generar: Letra, símbolo, o palab
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/elementos-tecla.svg)  
 
+# Acceso a todos los elementos de una tecla numérica
+
+
+
 # Modos de funcionamiento
 
 El comportamiento de una tecla depende **del modo** en el que se encuentre el **intérprete de BASIC**. Sabemos en qué modo estamos viendo la **letra** que aparece en el **cursor**: 
