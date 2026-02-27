@@ -417,6 +417,10 @@ Este es el resultado:
 
 # Instrucción REM: escribiendo mensajes, símbolos e instrucciones
 
+Para terminar de practicar, vamos a usar la instrucción **REM**, que sirve para poner **comentarios**. El intérprete de BASIC en realidad **ignora** esta instrucción: no hace nada. Tras la palabra reservada **REM** podemos escribir LO QUE QUERAMOS. Y por eso nos va a servir para practicar con la escritura de instrucciones y símbolos
+
+
+
  🚧 TODO 🚧  
 
 
