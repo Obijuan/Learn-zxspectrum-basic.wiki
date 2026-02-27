@@ -272,6 +272,14 @@ Se trata de una **instrucción válida**, que produce el resultado esperado de `
 
 ## Imprimiendo el número ---39
 
+Podemos añadir tantos signos menos como queramos. Si el número de signos menos es **impar** entonces el número resultante será **negativo**. Pero si hay un número par de signos menos, entonces será **positivo**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-16.png)  
+
+Efectivamente, al ejecutar el comando `PRINT ---39` obtenemos -39 como resultado, porque hay un número impar de signos menos
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-17.png)  
+
  🚧 TODO 🚧  
 
 
