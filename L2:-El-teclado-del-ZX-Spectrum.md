@@ -419,7 +419,25 @@ Este es el resultado:
 
 Para terminar de practicar, vamos a usar la instrucción **REM**, que sirve para poner **comentarios**. El intérprete de BASIC en realidad **ignora** esta instrucción: no hace nada. Tras la palabra reservada **REM** podemos escribir LO QUE QUERAMOS. Y por eso nos va a servir para **practicar** con la escritura de instrucciones y símbolos
 
+La instrucción **REM** es accesible mediante la tecla `E`
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-e-rem.svg)  
+
+Escribimos nuestra primera instrucción REM junto con un mensaje y unos símbolos:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-01.png)  
+
+Al pulsar **ENTER** se ejecuta, aunque el intérprete no hace nada, salvo informar de que la instrucción se ha ejecutado con éxito
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-02.png)  
+
+Para practicar, vamos a poner en una instrucción REM TODOS los símbolos e instrucciones asociados a la tecla `A`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-A.svg):
+
+Esta es la instrucción a generar: `REM STOP READ ~aaaAAA`. La palabra reservada **NEW** no la podemos poner porque es de acceso directo y sólo aparece en el modo K
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-03.png)   
 
  🚧 TODO 🚧  
 
