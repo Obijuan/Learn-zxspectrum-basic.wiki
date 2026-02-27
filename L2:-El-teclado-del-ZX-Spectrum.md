@@ -320,9 +320,10 @@ que da como resultado **-4**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-07.png)  
 
+# Multiplicaciones
+
  🚧 TODO 🚧  
 
-* Productos
 * Paréntesis!
 * Divisiones enteras
 * Valor absoluto!
