@@ -338,11 +338,23 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-09.png)  
 
+## Otras operaciones
+
+Realizamos dos multiplicaciones más, de forma independiente. Ejecutamos estas insrucciones:
+
+* `PRINT 1500*2000`
+* `PRINT 2 * -3`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-10.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-11.png)  
+
+# Poniéndo paréntesis
+
  🚧 TODO 🚧  
 
-* Mult: 1500 * 2000
-* Mult: 2 * -3
-* Paréntesis!
 * Valor absoluto!
 * Errores!
 * Instrucción REM para practicar!!!
