@@ -3,7 +3,10 @@
 # L2: El teclado del ZX Spectrum+
 
 * **Objetivos de la sesión**:   
-🚧 TODO 🚧  
+* Entender el teclado del ZX Spectrum
+* Aprender a escribir instrucciones y símbolos
+* Realizar impresión de números y expresiones con la instrucción PRINT
+* Practicar escribiendo símbolos e instrucciones con instrucción REM
 
 # Contenido
 
