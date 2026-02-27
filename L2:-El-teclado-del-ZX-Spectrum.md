@@ -117,7 +117,7 @@ Aprovechamos para aprender nuestra primera instrucción: **PRINT**, que nos perm
 
 Mirando el teclado de referencia vemos que esta instrucción se encuentra en la **tecla P**
 
-Tras hacer un reset de la máquina, el intérprete se encuentra en el modo `K`, aunque el cursor no está visible. Esto es lo que vemos:
+Tras hacer **un reset de la máquina**, el intérprete se encuentra en el modo `K`, aunque el cursor no está visible. Esto es lo que vemos:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-01.png)  
 
