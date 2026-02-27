@@ -119,6 +119,12 @@ Para ello vamos a introducir nuestra primera instrucción: **PRINT**, que nos pe
 
 ## Escribiendo la instrucción PRINT
 
+En los ordenadores actuales, los comandos los escribimos **carácter a carácter**. Si queremos escribir el comando **PRINT**, tenemos que pulsar las 5 teclas correspondientes a sus caracteres: `P`, `R`, `I`, `N` y por último `T`. Sin embargo, el ZX Spectrum funciona de manera diferente. La instrucción la escribe el intérprete de BASIC si pulsamos la tecla `P` CUANDO ESTAMOS EN EL MODO K
+
+Si observamos la tecla P, vemos que efectivamente aparece la palabra PRINT en la parte superior del saliente:
+
+(dibujo)...
+
 Aprovechamos para aprender nuestra primera instrucción: **PRINT**, que nos permite mostrar **valores numéricos** en la pantalla
 
 Mirando el teclado de referencia vemos que esta instrucción se encuentra en la **tecla P**
