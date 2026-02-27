@@ -47,7 +47,25 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 
 ## Mapeo de teclas
 
+En esta figura se muestran **las teclas** que hay que apretar en el **PC** (en amarillo) para acceder a las teclas del **ZX Spectrum+**. El resto de teclas son las mismas en ambos teclados
+
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-mapeo.svg)  
+
+En esta tabla se resumen las teclas
+
+| Tecla ZX Spectrum+ |  Tecla PC    | Notas          |
+|--------------------|--------------|----------------|
+|  Symbol shift      | Control      |                |
+|  Caps shift        | Shift        |                |
+|  Caps Lock         | Bloq. Mayusc |                |
+|  Extend Mode       | Alt gr.      |                |
+|  Edit              | TAB          |                |
+|  Graph             | `<`          | También `º`    |
+|  Break             | ESC          |                |
+|  True Video        | `'`          |                |
+|  Inv Video         | `¡`          |                |
+|  `;`               | `ñ`          | También Ctrl-O |
+|  `"`               | `´`          | También Ctrl-P |
 
 🚧 TODO 🚧  
 
