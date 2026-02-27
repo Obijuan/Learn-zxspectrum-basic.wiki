@@ -283,13 +283,12 @@ Efectivamente, al ejecutar el comando `PRINT ---39` obtenemos -39 como resultado
 
 # Sumando números
 
-Seguimos practicando con el teclado y la escritura de símbolos. Ahora vamos a realizar **cálculos** muy sencillos: **suma de números**. Para realizar la suma tenemos que teclear el símbolo `+`, que se encuentra en la letra `K`. Hay que apretar SYSMBOL SHIFT (o CONTROL en el PC) junto con la telca `K`
+Seguimos practicando con el teclado y la escritura de símbolos. Ahora vamos a realizar **cálculos** muy sencillos: **suma de números**. Para realizar la suma tenemos que teclear el símbolo `+`, que se encuentra en la letra `K`. Hay que apretar **SYSMBOL SHIFT** (o CONTROL en el PC) junto con la tecla `K`
 
-(Dibujo tecla K)
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-k-mas.svg)  
 
  🚧 TODO 🚧  
 
-* Sumas
 * Productos
 * Paréntesis!
 * Divisiones enteras
