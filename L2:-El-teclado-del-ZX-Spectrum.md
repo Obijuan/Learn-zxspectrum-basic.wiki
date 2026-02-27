@@ -248,6 +248,12 @@ Lo vemos en **esta animación**:
 
 ## Imprimiendo un número negativo grande
 
+Para practicar, vamos a imprimir el número `-17528`. Utilizamos la instrucción `PRINT -17528`. La escribimos y pulsamos ENTER
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-13.png)  
+
+
+
  🚧 TODO 🚧  
 
 
