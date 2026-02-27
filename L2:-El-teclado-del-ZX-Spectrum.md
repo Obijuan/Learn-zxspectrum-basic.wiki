@@ -16,6 +16,7 @@
 * [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
 * [Acceso a todos los elementos de una tecla numérica](#acceso-a-todos-los-elementos-de-una-tecla-num%C3%A9rica)  
 * [Imprimiendo números con PRINT](#imprimiendo-n%C3%BAmeros-con-print)  
+  * [Mostrando la instrucción PRINT](#mostrando-la-instrucci%C3%B3n-print)  
 
 
 🚧 TODO 🚧  
