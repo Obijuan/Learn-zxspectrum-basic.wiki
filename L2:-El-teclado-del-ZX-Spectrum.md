@@ -323,6 +323,10 @@ que da como resultado **-4**
 
 # Multiplicaciones
 
+La multiplicación de dos números se realiza con el símbolo `*` (asterisco) que se encuentra en la tecla `B`
+
+(Dibujo)  
+
  🚧 TODO 🚧  
 
 * Paréntesis!
