@@ -205,6 +205,17 @@ En **esta animación** se muestra el funcionamiento
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-06.gif)  
 
+## Imprimiendo un número más grande
+
+Seguimos practicando. Ahora vamos a imprimir un número más grande, como por ejempolo `2026`. Pulsamos `P` para obtener `PRINT` y luego escribirmos el número **dígito a dígito**: `2`, `0`, `2` y `6`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-07.png)  
+
+Y **Pulsamos ENTER**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-08.png)  
+
+Se nos imprime el número `2026` debajo del `2` anterior, en una **nueva línea**
 
  🚧 TODO 🚧  
 
