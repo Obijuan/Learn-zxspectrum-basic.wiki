@@ -68,6 +68,11 @@ En esta tabla se resumen las teclas
 |  `"`               | `´`          | También Ctrl-P |
 
 🚧 TODO 🚧  
+* Modos de funcionamiento
+  - K: Keyword: Escritura de instrucción
+  - L: Letter: Escritura de letra (en minúsculas)
+  - C: Cap: Escritura de letra en mayúsculas
+  - E: Extend: Modo extendido
 
  
 
