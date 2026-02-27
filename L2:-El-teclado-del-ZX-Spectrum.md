@@ -26,6 +26,7 @@
   * [Imprimiendo un número más grande](#imprimiendo-un-n%C3%BAmero-m%C3%A1s-grande)  
 * [Números negativos](#n%C3%BAmeros-negativos)  
   * [Imprimiendo el número -1](#imprimiendo-el-n%C3%BAmero--1)  
+  * [Imprimiendo un número negativo grande](#imprimiendo-un-n%C3%BAmero-negativo-grande)  
 
 
 
