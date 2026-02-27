@@ -15,7 +15,7 @@
 * [Modos de funcionamiento](#modos-de-funcionamiento)  
 * [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
 * [Acceso a todos los elementos de una tecla numérica](#acceso-a-todos-los-elementos-de-una-tecla-num%C3%A9rica)  
-
+* [Imprimiendo números con PRINT](#imprimiendo-n%C3%BAmeros-con-print)  
 
 
 🚧 TODO 🚧  
