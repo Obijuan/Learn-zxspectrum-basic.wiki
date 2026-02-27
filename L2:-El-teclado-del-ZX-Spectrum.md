@@ -19,6 +19,7 @@
   * [Mostrando la instrucción PRINT](#mostrando-la-instrucci%C3%B3n-print)  
   * [Tecleando una letra](#tecleando-una-letra)  
   * [Borrando una letra](#borrando-una-letra)  
+  * [Borrando una instrucción](#borrando-una-instrucci%C3%B3n)  
 
 
 🚧 TODO 🚧  
