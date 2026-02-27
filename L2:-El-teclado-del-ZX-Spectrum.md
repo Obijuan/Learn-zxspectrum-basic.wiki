@@ -455,9 +455,11 @@ Poco a poco vamos desbloqueando instrucciones y símbolos del BASIC del ZX Spect
 
 # Mapa del teclado conocido
 
-
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-conocido.svg)  
 
 # Conclusiones
+
+
 
  🚧 TODO 🚧  
 
