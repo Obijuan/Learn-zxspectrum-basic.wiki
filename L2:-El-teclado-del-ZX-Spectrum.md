@@ -232,7 +232,11 @@ Ya sabemos teclear la instrucción **PRINT** así como números compuestos de mu
 
 ## Imprimiendo el número -1
 
-Para escribir números negativos tenemos que colocar delante del número el símbolo `-` (menos). Se encuentra en la tecla `J`. Para escribirlo en el ZX SPECTRUM hay que apretar la tecla SYMBOL SHIFT y a la vez `J`. Desde el PC hay que apretar CONTROL+`J`
+Para escribir números negativos tenemos que colocar delante del número el símbolo `-` (menos). Se encuentra en la tecla `J`. 
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-j-menos.svg)  
+
+Para escribirlo en el ZX SPECTRUM hay que apretar la tecla SYMBOL SHIFT y a la vez `J`. Desde el PC hay que apretar CONTROL+`J`
 
 Partimos del **estado de reset**. Tecleamos `P`, CONTROL-`J` y `1`:
 
@@ -253,6 +257,8 @@ Para practicar, vamos a imprimir el número `-17528`. Utilizamos la instrucción
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-13.png)  
 
 ## Menos por menos es más
+
+
 
  🚧 TODO 🚧  
 
