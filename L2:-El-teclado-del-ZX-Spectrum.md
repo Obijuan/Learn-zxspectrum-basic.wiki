@@ -186,6 +186,10 @@ En **esta animación** lo vemos en funcionamiento
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-03.gif)  
 
+## Imprimiendo el número 2
+
+
+
  🚧 TODO 🚧  
 
 
