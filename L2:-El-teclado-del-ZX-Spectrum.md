@@ -22,6 +22,7 @@
   * [Borrando una instrucción](#borrando-una-instrucci%C3%B3n)  
 * [PRINT: Imprimiendo números](#print-imprimiendo-n%C3%BAmeros)  
   * [Imprimiendo el número 1](#imprimiendo-el-n%C3%BAmero-1)  
+  * [Imprimiendo el número 2](#imprimiendo-el-n%C3%BAmero-2)  
 
 
 🚧 TODO 🚧  
