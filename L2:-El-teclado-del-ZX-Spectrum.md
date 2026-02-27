@@ -38,6 +38,7 @@
   * [Otras operaciones](#otras-operaciones)  
 * [Poniendo paréntesis](#poni%C3%A9ndo-par%C3%A9ntesis)  
 * [Error de sintáxis en la expresión](#error-de-sint%C3%A1xis-en-la-expresi%C3%B3n)  
+* [Instrucción ABS: Obteniendo el valor absoluto](#instrucci%C3%B3n-abs-obteniendo-el-valor-absoluto)  
 
 
 
