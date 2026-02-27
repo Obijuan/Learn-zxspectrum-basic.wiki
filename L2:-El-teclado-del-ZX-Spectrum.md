@@ -134,6 +134,11 @@ Si ahora volvemos a apretar la tecla `P`, nos aparece la letra `p`, en minúscul
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-03.png)  
 
+Observamos que seguimos estando en el modo `L`, por lo que si apretásemos otra letra, como por ejemplo la `A`, aparece en pantalla (en minúsculas). El cursor avanza hacia la siguiente posición de la derecha y el cursor sigue mostrando la `L` para indicar que seguimos en el modo letras
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-04.png)  
+
+## Borrando una letra
 
 
  🚧 TODO 🚧  
