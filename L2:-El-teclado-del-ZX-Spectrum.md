@@ -39,11 +39,11 @@
 * [Error de sintáxis en la expresión](#error-de-sint%C3%A1xis-en-la-expresi%C3%B3n)  
 * [Instrucción ABS: Obteniendo el valor absoluto](#instrucci%C3%B3n-abs-obteniendo-el-valor-absoluto)  
 * [Instrucción REM: Escribiendo mensajes, símbolos e instrucciones](#instrucci%C3%B3n-rem-escribiendo-mensajes-s%C3%ADmbolos-e-instrucciones)  
+* [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces) 
 
-
-
-
-🚧 TODO 🚧  
 
 # Introducción
 
@@ -51,7 +51,9 @@ Antes de empezar a **programar** el ZX Spectrum en **BASIC** hay que **dominar s
 
 Si estamos trabajando con un **Spectrum real**, esto no es un problema ya que en su teclado se pueden leer las instrucciones asociadas a cada tecla. Sin embargo, si estamos en **un emulador** que se ejecuta en **nuestro propio ordenador**, esto es un problema. Nuestro ordenador tiene un teclado QUE **NO** es el del spectrum, y por tanto no sabemos qué instrucción BASIC se corresponde con cada tecla
 
-Para programa el spectrum tenemos que conocer **este mapeo** entre las teclas de nuestro ordenador y el propio Spectrum. Y también la **terminología** utiliza
+Para programa el spectrum tenemos que conocer **este mapeo** entre las teclas de nuestro ordenador y el propio Spectrum. Y también la **terminología** utilizada
+
+Para practicar escribiremos números y expresiones, cuyo resultado veremos en la pantalla. El objetivo todavía NO es programar, sino aprender las combinaciones de teclas necesarias para escribir estas expresiones
 
 # Acceso al teclado desde el emulador
 
