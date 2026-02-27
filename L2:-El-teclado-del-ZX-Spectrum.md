@@ -44,12 +44,11 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-zx%2B.svg)  
 
+## Mapeo de teclas
+
 🚧 TODO 🚧  
 
-* Mapeo de teclas directas
-  - `"` --> `´` (Ctrl-P)  
-  - `,` --> `,`  
-  - `.` --> `.`  
+ 
 
 
 
