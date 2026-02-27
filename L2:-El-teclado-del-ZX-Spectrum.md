@@ -24,6 +24,7 @@
   * [Imprimiendo el número 1](#imprimiendo-el-n%C3%BAmero-1)  
   * [Imprimiendo el número 2](#imprimiendo-el-n%C3%BAmero-2)  
   * [Imprimiendo un número más grande](#imprimiendo-un-n%C3%BAmero-m%C3%A1s-grande)  
+* [Haciendo cálculos](#haciendo-c%C3%A1lculos)  
 
 
 🚧 TODO 🚧  
