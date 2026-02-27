@@ -189,7 +189,15 @@ En **esta animación** lo vemos en funcionamiento
 
 ## Imprimiendo el número 2
 
+Repetimos el experimento, pero ahora con el número `2`. Partimos del estado anterior, en el que habíamos impreso un `1` en la pantalla. Escribimos el comando `PRINT 2` como ya sabemos: Pulsamos la tecla `P` seguida del número `2`:
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-04.png)  
+
+y ahora pulsamos **ENTER**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-05.png)  
+
+Se imprime el **número 2** debajo del número 1. Decimos que el `2` está una línea por debajo de `1`. En la parte inferior aparece el mismo mensaje de confirmación de que la instrucción se ha **ejecutado correctamente**: `0 OK, 0:1`
 
  🚧 TODO 🚧  
 
