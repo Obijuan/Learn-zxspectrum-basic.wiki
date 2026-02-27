@@ -109,6 +109,9 @@ Por lo demás estas teclas se comportan igual que el resto
 # Imprimiendo números con PRINT
 
 Vamos a practicar con el teclado, para comprender los **modos de funcionamiento** y familiarizarnos con las combinaciones de teclas
+
+## Mostrando la instrucción PRINT
+
 Aprovechamos para aprender nuestra primera instrucción: **PRINT**, que nos permite mostrar **valores numéricos** en la pantalla
 
 Mirando el teclado de referencia vemos que esta instrucción se encuentra en la **tecla P**
@@ -117,9 +120,13 @@ Tras hacer un reset de la máquina, el intérprete se encuentra en el modo `K`, 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-01.png)  
 
-Si ahora apretamos la tecla `P`, aparece impresa la palabra reservada **PRINT** en la pantalla, y a la derecha el cursor parpadeante muestra la letra `L` para indicar que ahora está en modo letras
+Si ahora apretamos la tecla `P`, aparece impresa la palabra reservada **PRINT** en la pantalla, y a la derecha el cursor parpadeante muestra la letra `L` para indicar que ahora está en **modo letras**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-02.png)  
+
+Si volvemos a apretar la tecla `P`, nos aparece la letra `p`, en minúsculas. NO vuelve a salir otro PRINT porque estamos ahora en el modo letras
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-03.png)  
 
 
 
