@@ -1,5 +1,4 @@
-🚧 TODO 🚧  
-(Portada)    
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/raw/main/wiki/L2/teclado-zx%2B.svg)  
 
 # L2: El teclado del ZX Spectrum+
 
