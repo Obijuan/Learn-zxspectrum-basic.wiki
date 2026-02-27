@@ -166,14 +166,11 @@ En esta **animación** se escribe la instrucción **PRINT** y luego se borra
 
 # PRINT: Imprimiendo números
 
-Ya estamos listos para **ejecutar nuestra primera instrucción**, que será `PRINT`. Comenzamos imprimiendo números, para luego pasar a expresiones
+Ya estamos listos para **ejecutar nuestra primera instrucción**, que será `PRINT`. Comenzamos **imprimiendo números**, para luego pasar a **expresiones**
 
-## TODO
+## Imprimiendo el número 1
 
-
-
-
-Queremos imprimir en la pantalla el **número 1**. Para ello usamos la instrucción `PRINT 1`
+Comenzamos imprimiendo en la pantalla el **número 1**. Para ello usamos la instrucción `PRINT 1`
 
 Lo primero que hacemos es mostrar la instrucción **PRINT** pulsando la tecla `P` en el modo `K`, como ya sabemos. A continuación pulsamos la tecla `1`:
 
