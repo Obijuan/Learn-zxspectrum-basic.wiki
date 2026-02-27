@@ -223,11 +223,25 @@ En **esta animación** lo vemos en funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-09.gif)  
 
-# Haciendo cálculos
+# Números negativos
 
 Ya sabemos teclear la instrucción **PRINT** así como números compuestos de muchos dígitos. Lo siguiente que vamos a aprender es a **escribir símbolos**. Para ello tenemos que utilizar la tecla **SYMBOL SHIFT** del ZX Spectrum, que se corresponde con la tecla **CONTROL** del PC
 
-## Sumando 1+1
+## Imprimiendo el número -1
+
+Para escribir números negativos tenemos que colocar delante del número el símbolo `-` (menos). Se encuentra en la tecla `J`. Para escribirlo en el ZX SPECTRUM hay que apretar la tecla SYMBOL SHIFT y a la vez `J`. Desde el PC hay que apretar CONTROL+`J`
+
+Partimos del **estado de reset**. Tecleamos `P`, CONTROL-`J` y `1`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-10.png)  
+
+y **pulsamos ENTER**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-11.png)  
+
+Lo vemos en **esta animación**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-12.gif)  
 
  🚧 TODO 🚧  
 
