@@ -141,6 +141,21 @@ Observamos que seguimos estando en el modo `L`, por lo que si apretásemos otra 
 
 ## Borrando una letra
 
+Si pulsamos la tecla **DEL** para borrar, el curso se desplaza un carácter la izquierda y borra la última letra. Si lo pulsamos dos veces borramos las dos letras `a` y `p` que habíamos tecleado antes
+
+En esta **animación** se muestra el proceso completo de mostrar "PRINT pa" y luego borrar las dos letras:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-05.gif)  
+
+## Borrando una instrucción
+
+Si lo que está a la izquierda del cursor es **una instrucción**, al apretar la tecla DEL **se borra la instrucción completa**. El intérprete de BASIC sabe que es una palabra reservada y la borra completamente. Observa que al borrarla el cursor muestra una `K`, para indicar que estamos en el **modo de palabras reservadas** (keywords)
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-06.png)  
+
+En esta **animación** se escribe la instrucción **PRINT** y luego se borra
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-07.gif)  
 
  🚧 TODO 🚧  
 
