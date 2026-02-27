@@ -17,6 +17,7 @@
 * [Acceso a todos los elementos de una tecla numérica](#acceso-a-todos-los-elementos-de-una-tecla-num%C3%A9rica)  
 
 
+
 🚧 TODO 🚧  
 
 # Introducción
@@ -105,7 +106,7 @@ El símbolo indicado a la izquierda del número, en la parte superior, se imprim
 
 Por lo demás estas teclas se comportan igual que el resto
 
-
+# Imprimiendo números con PRINT
 
  🚧 TODO 🚧  
 
