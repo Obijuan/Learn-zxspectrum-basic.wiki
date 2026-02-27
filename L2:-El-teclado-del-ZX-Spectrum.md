@@ -13,6 +13,7 @@
 * [Teclado de referencia](#teclado-de-referencia)  
 * [Mapeo de teclas](#mapeo-de-teclas)  
 * [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
+* [Acceso a todos los elementos de una tecla numérica](#acceso-a-todos-los-elementos-de-una-tecla-num%C3%A9rica)  
 * [Modos de funcionamiento](#modos-de-funcionamiento)  
 
 🚧 TODO 🚧  
