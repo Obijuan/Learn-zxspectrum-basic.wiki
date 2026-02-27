@@ -461,9 +461,11 @@ Poco a poco vamos desbloqueando instrucciones y símbolos del BASIC del ZX Spect
 
 # Conclusiones
 
+Ya tenemos dominado el teclado del ZX Spectrum, y podemos escribir cualquier instrucción o símbolo. En el camino hemos aprendido nuestra primera instrucción: **PRINT**, que nos ha servido para **imprimir números** y **expresiones matemáticas** en la pantalla. ¡Ya podemos usar el ZX Spectrum como una calculadora!
 
+También hemos aprendido la instrucción **ABS** para calcular el valor absoluto, y la instrucción **REM** para poner comentarios, y que el intérprete de BASIC ignora. La hemos usado para practicar escribiendo instrucciones y símbolos
 
- 🚧 TODO 🚧  
+¡Ya está todo listo para empezar a programar!
 
 # Autor  
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
