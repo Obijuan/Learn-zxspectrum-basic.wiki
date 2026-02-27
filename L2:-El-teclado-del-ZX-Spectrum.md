@@ -329,9 +329,14 @@ La multiplicación de dos números se realiza con el símbolo `*` (asterisco) qu
 
  🚧 TODO 🚧  
 
+* Mul: 2*3
+* Mult: 1500 * 2000
+* Mult: 2 * -3
 * Paréntesis!
-* Divisiones enteras
 * Valor absoluto!
+* Errores!
+* Instrucción REM para practicar!!!
+
 
 
 
