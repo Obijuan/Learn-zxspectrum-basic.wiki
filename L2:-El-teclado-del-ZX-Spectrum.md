@@ -108,6 +108,17 @@ Por lo demás estas teclas se comportan igual que el resto
 
 # Imprimiendo números con PRINT
 
+Vamos a practicar con el teclado, para comprender los **modos de funcionamiento** y familiarizarnos con las combinaciones de teclas
+Aprovechamos para aprender nuestra primera instrucción: **PRINT**, que nos permite mostrar **valores numéricos** en la pantalla
+
+Mirando el teclado de referencia vemos que esta instrucción se encuentra en la **tecla P**
+
+Tras hacer un reset de la máquina, el intérprete se encuentra en el modo `K`, aunque el cursor no está visible. Esto es lo que vemos:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-01.png)  
+
+
+
  🚧 TODO 🚧  
 
 
