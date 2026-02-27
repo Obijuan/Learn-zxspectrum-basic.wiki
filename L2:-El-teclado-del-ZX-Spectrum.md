@@ -355,6 +355,22 @@ Este es el resultado:
 
 # Poniéndo paréntesis
 
+Para cambiar la prioridad de las operaciones utilizamos paréntesis, que se encuentran en las teclas `8` y `9`. Obtenemos los paréntesis pulsando la tecla **SYMBOL SHIFT** (o CONTROL en el PC)  
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclas-8-9-parentesis.svg)  
+
+Como ejemplo realizamos estas tres operaciones:
+
+* `PRINT (2+3)*10`
+* `PRINT -(10+2)`
+* `PRINT ((5))`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-12.svg)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-13.png)  
+
  🚧 TODO 🚧  
 
 * Valor absoluto!
