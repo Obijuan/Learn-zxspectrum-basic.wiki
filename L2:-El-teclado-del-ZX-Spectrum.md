@@ -70,10 +70,11 @@ En esta tabla se resumen las teclas
 
 ## Acceso a todos los elementos de una tecla
 
-🚧 TODO 🚧  
+En cada tecla hay *5 elementos** que se pueden generar: Letra, símbolo, o palabra reservada. El elemento impreso en la pantalla depende del **estado del intérprete** y de la combinación de teclas apretada. En esta figura se muestra cómo generar todos los elementos de la tecla `Q`. En la parte superior se muestran las combinaciones de teclas del ZX-Spectrum. Y en la parte inferior las teclas equivalentes que hay que apretar en el PC
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/elementos-tecla.svg)  
 
+## Modos de funcionamiento
 
 🚧 TODO 🚧  
 * Modos de funcionamiento
