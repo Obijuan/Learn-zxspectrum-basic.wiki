@@ -393,7 +393,7 @@ Se produce el error al darle al ENTER. Luego se corrige y la instrucción se eje
 
 # Instrucción ABS: Obteniendo el valor absoluto
 
-La instrucción **ABS** es la función matemática de obtención del **valor absoluto**. Se encuentra en la tecla `G`, y para obtenerla es preciso pasar al **modo extendido**, pulsando la tecla **ALT GR** en el PC
+La instrucción **ABS** es la función matemática de obtención del **valor absoluto**. Se encuentra en la tecla `G`, y para obtenerla es preciso pasar al **modo extendido**, pulsando la tecla **ALT GR** en el PC. Estamos probando precisamente esta instrucción para practicar la obtención de instrucciones en modo extendido
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-g-abs.svg)  
 
@@ -413,9 +413,10 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-04.png)  
 
+# Instrucción REM: escribiendo mensajes, símbolos e instrucciones
+
  🚧 TODO 🚧  
 
-* Instrucción REM para practicar!!!
 
 
 
