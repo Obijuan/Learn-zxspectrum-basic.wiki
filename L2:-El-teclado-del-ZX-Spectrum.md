@@ -33,6 +33,7 @@
   * [Sumando 1+1](#sumando-11)  
   * [Sumando números más grandes](#sumando-numeros-m%C3%A1s-grandes)  
   * [Sumando números con signo](#sumando-n%C3%BAmeros-con-signo)  
+* [Multiplicaciones](#multiplicaciones)  
 
 
 
