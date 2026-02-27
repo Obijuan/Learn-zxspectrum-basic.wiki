@@ -34,6 +34,7 @@
   * [Sumando números más grandes](#sumando-numeros-m%C3%A1s-grandes)  
   * [Sumando números con signo](#sumando-n%C3%BAmeros-con-signo)  
 * [Multiplicaciones](#multiplicaciones)  
+  * [Operación 2*3](#operaci%C3%B3n-23)  
 
 
 
