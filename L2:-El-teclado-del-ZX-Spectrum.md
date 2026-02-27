@@ -290,6 +290,8 @@ Seguimos practicando con el teclado y la escritura de símbolos. Ahora vamos a r
 
 ## Sumando 1+1 
 
+Para realizar la operación `1+1` ejecutamos la instrucción `PRINT 1+1`, que nos devuelve el valor `2` en la pantalla
+
  🚧 TODO 🚧  
 
 * suma: 12345 + 67890 (Numeros grandes)
