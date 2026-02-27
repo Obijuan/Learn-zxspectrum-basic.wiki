@@ -71,6 +71,11 @@ En esta tabla se resumen las teclas
 ## Acceso a todos los elementos de una tecla
 
 🚧 TODO 🚧  
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/elementos-tecla.svg)  
+
+
+🚧 TODO 🚧  
 * Modos de funcionamiento
   - K: Keyword: Escritura de instrucción
   - L: Letter: Escritura de letra (en minúsculas)
@@ -81,5 +86,5 @@ En esta tabla se resumen las teclas
 
 
 
-🚧 TODO 🚧  
+
 
