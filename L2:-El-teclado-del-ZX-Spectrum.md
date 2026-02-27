@@ -330,6 +330,14 @@ La multiplicación de dos números se realiza con el símbolo `*` (asterisco) qu
 
 ## Operación 2*3
 
+Realizamos la operación `2*3` con la instrucción `PRINT 2*3`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-08.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-expr-09.png)  
+
  🚧 TODO 🚧  
 
 * Mult: 1500 * 2000
