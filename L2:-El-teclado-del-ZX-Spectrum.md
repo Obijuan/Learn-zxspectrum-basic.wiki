@@ -20,6 +20,7 @@
   * [Tecleando una letra](#tecleando-una-letra)  
   * [Borrando una letra](#borrando-una-letra)  
   * [Borrando una instrucción](#borrando-una-instrucci%C3%B3n)  
+  * [Imprimiendo el número 1](#imprimiendo-el-n%C3%BAmero-1)  
 
 
 🚧 TODO 🚧  
