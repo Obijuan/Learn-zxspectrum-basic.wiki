@@ -111,7 +111,7 @@ El símbolo indicado a la izquierda del número, en la parte superior, se imprim
 
 Por lo demás estas teclas se comportan igual que el resto
 
-# Imprimiendo números con PRINT
+# La instrucción PRINT
 
 Vamos a practicar con el teclado, para comprender los **modos de funcionamiento** y familiarizarnos con las combinaciones de teclas
 
