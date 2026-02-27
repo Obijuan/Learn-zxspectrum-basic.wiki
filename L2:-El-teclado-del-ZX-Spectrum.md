@@ -218,6 +218,10 @@ Y **Pulsamos ENTER**:
 
 Se nos imprime el número `2026` debajo del `2` anterior, en una **nueva línea**
 
+En **esta animación** lo vemos en funcionamiento:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-09.gif)  
+
  🚧 TODO 🚧  
 
 
