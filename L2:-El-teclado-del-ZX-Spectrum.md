@@ -47,7 +47,6 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 🚧 TODO 🚧  
 
 * Mapeo de teclas directas
-  - `;` --> `ñ` (o Ctrl-O)  
   - `"` --> `´` (Ctrl-P)  
   - `,` --> `,`  
   - `.` --> `.`  
