@@ -18,6 +18,7 @@
 * [Imprimiendo números con PRINT](#imprimiendo-n%C3%BAmeros-con-print)  
   * [Mostrando la instrucción PRINT](#mostrando-la-instrucci%C3%B3n-print)  
   * [Tecleando una letra](#tecleando-una-letra)  
+  * [Borrando una letra](#borrando-una-letra)  
 
 
 🚧 TODO 🚧  
