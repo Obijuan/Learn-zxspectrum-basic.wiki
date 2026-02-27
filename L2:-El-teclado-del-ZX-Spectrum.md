@@ -443,10 +443,19 @@ En este otro ejemplo escribimos la instrucción: `REM <> () [] {} \/ | ©`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-04.png)   
 
+# Conclusiones
+
  🚧 TODO 🚧  
 
+# Autor  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
 
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
 
+# Licencia
 
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
+# Enlaces
+* [Manual de usuario del ZX Spectrum+ (PDF)](https://trastero.speccy.org/cosas/manuales/ZXSpectrum+GuiaParaElEmpleo.pdf)  
 
