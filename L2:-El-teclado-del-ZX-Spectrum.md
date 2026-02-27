@@ -325,11 +325,12 @@ que da como resultado **-4**
 
 La multiplicación de dos números se realiza con el símbolo `*` (asterisco) que se encuentra en la tecla `B`
 
-(Dibujo)  
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/tecla-b-producto.svg)  
+
+## Operación 2*3
 
  🚧 TODO 🚧  
 
-* Mul: 2*3
 * Mult: 1500 * 2000
 * Mult: 2 * -3
 * Paréntesis!
