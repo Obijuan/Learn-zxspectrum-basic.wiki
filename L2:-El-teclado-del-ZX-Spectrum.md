@@ -439,6 +439,10 @@ Esta es la instrucción a generar: `REM STOP READ ~aaaAAA`. La palabra reservada
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-03.png)   
 
+En este otro ejemplo escribimos la instrucción: `REM <> () [] {} \/ | ©`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-04.png)   
+
  🚧 TODO 🚧  
 
 
