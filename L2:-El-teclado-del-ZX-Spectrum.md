@@ -222,6 +222,12 @@ En **esta animación** lo vemos en funcionamiento:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/print-number-09.gif)  
 
+# Haciendo cálculos
+
+Ya sabemos teclar la instrucción **PRINT** así como números compuestos de muchos dígitos. Lo siguiente que vamos a aprender es a **escribir símbolos**. Para ello tenemos que utilizar la tecla **SYMBOL SHIFT** del ZX Spectrum, que se corresponde con la tecla **CONTROL** del PC
+
+## Sumando 1+1
+
  🚧 TODO 🚧  
 
 
