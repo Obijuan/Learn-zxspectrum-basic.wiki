@@ -447,6 +447,16 @@ En este otro ejemplo escribimos la instrucción: `REM <> () [] {} \/ | ©`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/REM-04.png)   
 
+# Resumen de instrucciones y símbolos dominados
+
+Poco a poco vamos desbloqueando instrucciones y símbolos del BASIC del ZX Spectrum. Estos son los que ya tenemos dominados
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclas-resumen.svg)  
+
+# Mapa del teclado conocido
+
+
+
 # Conclusiones
 
  🚧 TODO 🚧  
