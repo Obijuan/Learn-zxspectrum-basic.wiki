@@ -405,6 +405,14 @@ Este es el resultado:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-02.png)  
 
+Ahora probamos con un número positivo. Esta es la instrucción `PRINT ABS 12345`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-03.png)  
+
+Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/abs-04.png)  
+
  🚧 TODO 🚧  
 
 * Instrucción REM para practicar!!!
