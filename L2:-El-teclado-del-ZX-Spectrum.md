@@ -11,8 +11,9 @@
 * [Introducción](#introducci%C3%B3n)  
 * [Acceso al teclado desde el emulador](#acceso-al-teclado-desde-el-emulador)  
 * [Teclado de referencia](#teclado-de-referencia)  
-  * [Mapeo de teclas](#mapeo-de-teclas)  
-  * [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
+* [Mapeo de teclas](#mapeo-de-teclas)  
+* [Acceso a todos los elementos de una tecla](#acceso-a-todos-los-elementos-de-una-tecla)  
+* [Modos de funcionamiento](#modos-de-funcionamiento)  
 
 🚧 TODO 🚧  
 
@@ -46,7 +47,7 @@ Esta es la **imagen del teclado del ZX Spectrum+**, sacada directamente del emul
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-zx%2B.svg)  
 
-## Mapeo de teclas
+# Mapeo de teclas
 
 En esta figura se muestran **las teclas** que hay que apretar en el **PC** (en amarillo) para acceder a las teclas del **ZX Spectrum+**. El resto de teclas son las mismas en ambos teclados
 
@@ -68,22 +69,39 @@ En esta tabla se resumen las teclas
 |  `;`               | `ñ`          | También Ctrl-O |
 |  `"`               | `´`          | También Ctrl-P |
 
-## Acceso a todos los elementos de una tecla
+# Acceso a todos los elementos de una tecla
 
 En cada tecla hay *5 elementos** que se pueden generar: Letra, símbolo, o palabra reservada. El elemento impreso en la pantalla depende del **estado del intérprete** y de la combinación de teclas apretada. En esta figura se muestra cómo generar todos los elementos de la tecla `Q`. En la parte superior se muestran las combinaciones de teclas del ZX-Spectrum. Y en la parte inferior las teclas equivalentes que hay que apretar en el PC
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/elementos-tecla.svg)  
 
-## Modos de funcionamiento
+# Modos de funcionamiento
 
-🚧 TODO 🚧  
+El comportamiento de una tecla depende **del modo** en el que se encuentre el **intérprete de BASIC**. Sabemos en qué modo estamos viendo la **letra** que aparece en el **cursor**: 
+
+| Cursor | Modo de funcionamiento | Descripción |
+|--------|------------------------|-------------|
+|  `K`   |  Keyword               | Escritura de Instrucciones |
+|  `L`   |  Letter                | Escritura de letras   |
+|  `C`   |  Capital               | Escritura de letras en mayúsculas |
+|  `E`   |  Modo extendido        | Escritura de elementos del modo extendido |
+|  `G`   |  Modo grafico          | Escritura de caracteres gráficos (En los números del 1 al 9) |
+
+Inicialmente el intérprete está en el modo `K`. Esto significa que lo que se mostrará en la pantalla al apretar una tecla será un instrucción. En concreto la instrucción indicada como **acceso directo**. Así por ejemplo, si en este modo apretamos la tecla `P`, lo que aparece en la pantalla es la instrucción **PRINT**
+
+Tras este modo, el intérprete entra en el **modo letra**, donde se muestra la letra indicada por la teclas. Si pulsamos `P`, aparece la letra `p` (en minúsculas). Si estando en este modo apretamos **caps lock**, pasamos al modo **letras mayúsculas**. Al apretar `P` obtenemos la letra `P`
+
+A los modos **extendido** y **gráfico** entramos explícitamente apretando la tecla **EXTEND MODE** (Alt gr) o **GRAPH** (`<`) respectivamente
+
+
+
 * Modos de funcionamiento
   - K: Keyword: Escritura de instrucción
   - L: Letter: Escritura de letra (en minúsculas)
   - C: Cap: Escritura de letra en mayúsculas
   - E: Extend: Modo extendido
 
- 
+ 🚧 TODO 🚧  
 
 
 
