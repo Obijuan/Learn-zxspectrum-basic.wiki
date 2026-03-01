@@ -258,8 +258,6 @@ y pulsamos **ENTER**. La pantalla se pone en **blanco**. Pinchamos en el icono d
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-03.png)  
 
-🚧 DEBUG 🚧  
-
 Ahora seleccionamos el fichero a cargar: `Prog01-bas.tap` y pichamos en **OPEN**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-04.png)  
@@ -283,6 +281,8 @@ Si usamos el comando **LIST** vemos el listado del programa, para verificar que 
 ¡Ya hemos cargado nuestro primer programa!
 
 # Ejemplo 2: Prog-02-bas: Líneas 10, 20 y 30
+
+🚧 DEBUG 🚧  
 
 Esta es la pinta que tiene nuestro **primer programa**:
 
