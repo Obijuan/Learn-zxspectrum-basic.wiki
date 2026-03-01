@@ -18,6 +18,7 @@
 * [Instrucción LIST: Mostrando el programa](#instrucci%C3%B3n-list-mostrando-el-programa)  
 * [Guardando el estado de la máquina](#guardando-el-estado-de-la-m%C3%A1quina)  
 * [Ficheros .tap: Imágenes de cinta](#ficheros-tap-im%C3%A1genes-de-cinta)  
+  * [Grabando un programa basic en un fichero .tap](#grabando-un-programa-basic-en-un-fichero-tap)   
 
 
 🚧 TODO 🚧  
