@@ -475,11 +475,5 @@ Lo que queda por hacer es aprender el funcionamiento del resto de instrucciones 
 [![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
 
 # Enlaces
-* 🚧 TODO 🚧  
-
-
-
-
-
-
-
+* [Conversor online de .bas a .tap](https://zx.remysharp.com/bas/)  
+* [Programa bas2tap](https://github.com/speccyorg/bas2tap). Conversor de fichero en Basic (.bas) a .tap
