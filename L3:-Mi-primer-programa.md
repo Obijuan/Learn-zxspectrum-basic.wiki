@@ -207,7 +207,9 @@ Pulsamos en la tecla de **RECORD** para comenzar la grabación
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-11.png)  
 
+El botón de **RECORD** se queda pulsado, la cinta comienza a **moverse** y en la parte superior veremos el mensaje **Tape recording...**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-12.png)  
 
 🚧 TODO 🚧  
 
