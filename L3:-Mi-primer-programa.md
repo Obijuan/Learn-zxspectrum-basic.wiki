@@ -137,7 +137,6 @@ Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y
 
 
 🚧 TODO 🚧  
-* Mi primer programa: Impresión de numeros 1 y 2
 * Guardando el esado de la máquina
 * Grabación a fichero .tap
 * Abriendo un fichero .tap
