@@ -158,7 +158,7 @@ La ventaja de los ficheros **.tap** es que son **estándares**, y que se pueden 
 
 ## Grabando un programa BASIC en un fichero .tap
 
-
+Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog-01-bas.tap`. Para que el spectrum envíe los datos a la cinta, a través del **cable de audio**, se utiliza la instrucción `SAVE`, que se encuentra en la tecla `S`
 
 🚧 TODO 🚧  
 
