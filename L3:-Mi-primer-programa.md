@@ -313,6 +313,21 @@ Al pulsar **ENTER** la instrucción se inserta en su posición correcta: en este
 
 Observa que el **cursor vertical** se coloca en la nueva línea insertada
 
+# Editando los programas
+
+Vamos a aprender a modificar los programas, añadiendo nuevas instrucciones, borrando líneas y editando líneas ya existentes. Partimos del programa `Prog04-bas` de la sección anterior y vamos a modificarlo
+
+## Añadiendo líneas
+
+Ya sabemos cómo añadir nuevas líneas. Basta con escribir el nuevo número de línea seguido de la instrucción. Vamos a añadir la línea 40 para imprimir la suma 1+2:  `40 PRINT 1+2`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-01.png)  
+
+Pulsamos **ENTER**. Se añade la nueva línea:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-02.png)  
+
+## Modificando una línea
 
 🚧 TODO 🚧  
 
