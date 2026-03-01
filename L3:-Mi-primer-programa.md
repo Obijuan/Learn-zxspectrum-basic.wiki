@@ -291,7 +291,26 @@ y lo guardamos como **Prog02-bas** en los dos formatos que conocemos:
 
 Ahora entre cada instrucción tenemos espacio para meter **10** instrucciones nuevas. Este es el estándar en el lenguaje BASIC. SIEMPRE escribieremos los programas utilizando esta nomenclatura de múltiplos de 10. Y al modificarlos añadiremos las líneas intermedias necesarias
 
+# Ejemplo 3: Prog-03-bas: Añadiendo comentarios
 
+Es importante añadir comentarios a nuestros programas. Se ponen con la instrucción **REM** que ya conocemos. Vamos a insertar un comentario al comienzo, en la **línea 5**, donde pondremos el nombre. Así queda el programa:
+
+```basic
+5 REM ==== Prog03-bas ====
+10 CLS
+20 PRINT 1
+30 PRINT 2
+```
+
+Para añadir la línea 5 basta con escribirla en la parte inferior:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Prog03-bas-01.png)  
+
+Al pulsar **ENTER** la instrucción se inserta en su posición correcta: en este caso en la primera línea
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Prog03-bas-02.png)  
+
+Observa que el **cursor vertical** se coloca en la nueva línea insertada
 
 
 🚧 TODO 🚧  
