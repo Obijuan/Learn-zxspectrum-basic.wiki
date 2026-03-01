@@ -442,6 +442,40 @@ Ya tenemos el programa cargado. Lo ejecutamos para probarlo:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-09.png)  
 
+# Resumen de instrucciones y símbolos dominados
+
+Estas son las instrucciones que hemos aprendido en esta sesión
+
+🚧 TODO 🚧  
+
+![]()  
+
+# Mapa del teclado conocido
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-conocido.svg)  
+
+# Conclusiones
+
+Ya tenemos dominado el teclado del ZX Spectrum, y podemos escribir cualquier instrucción o símbolo. En el camino hemos aprendido nuestra primera instrucción: **PRINT**, que nos ha servido para **imprimir números** y **expresiones matemáticas** en la pantalla. ¡Ya podemos usar el ZX Spectrum como una calculadora!
+
+También hemos aprendido la instrucción **ABS** para calcular el valor absoluto, y la instrucción **REM** para poner comentarios, y que el intérprete de BASIC ignora. La hemos usado para practicar escribiendo instrucciones y símbolos
+
+¡Ya está todo listo para empezar a programar!
+
+# Autor  
+* [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
+
+![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-urjc-gsyc.svg)  
+
+# Licencia
+
+[![](https://github.com/myTeachingURJC/2019-20-LAB-AO/blob/master/wiki/Portada/Logo-cc-by-sa.svg)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)  
+
+# Enlaces
+* [Manual de usuario del ZX Spectrum+ (PDF)](https://trastero.speccy.org/cosas/manuales/ZXSpectrum+GuiaParaElEmpleo.pdf)  
+
+
+
 🚧 TODO 🚧  
 
 
