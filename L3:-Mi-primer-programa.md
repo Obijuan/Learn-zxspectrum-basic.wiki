@@ -446,11 +446,11 @@ Ya tenemos el programa cargado. Lo ejecutamos para probarlo:
 
 Estas son las instrucciones que hemos aprendido en esta sesión
 
-🚧 TODO 🚧  
-
-![]()  
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Teclas-resumen.svg)  
 
 # Mapa del teclado conocido
+
+🚧 TODO 🚧  
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L2/teclado-conocido.svg)  
 
