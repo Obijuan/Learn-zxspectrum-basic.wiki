@@ -215,6 +215,10 @@ Desde el Spectrum pulsamos cualquier tecla. Empeiza la grabación. En los bordes
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-13.png)  
 
+Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, indicando que la grabación se ha realizado con éxito. Pulsamos el botón de **STOP** en la grabadora
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-14.png)  
+
 🚧 TODO 🚧  
 
 
