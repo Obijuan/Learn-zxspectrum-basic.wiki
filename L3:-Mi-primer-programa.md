@@ -262,6 +262,33 @@ Si usamos el comando **LIST** vemos el listado del programa, para verificar que 
 
 ¡Ya hemos cargado nuestro primer programa!
 
+# Ejemplo 2: Prog-02-bas: Líneas 10, 20 y 30
+
+Esta es la pinta que tiene nuestro **primer programa**:
+
+```basic
+1 CLS
+2 PRINT 1
+3 PRINT 2
+```
+
+Pero tiene un **problema**. Si ahora quisiéramos añadir una instrucción nueva entre la que está en la línea 1 y la línea 2... ¿Qué número de liea le asignamos?. Los números de línea tienen que ser **número enteros**. Por tanto no podemos usar como número de línea 1.5
+
+La solución es **escribir** los programas usando **números de línea múltiplos de 10**. Así que el programa anterior lo reescribimos de esta otra manera:
+
+```basic
+10 CLS
+20 PRINT 1
+30 PRINT 2
+```
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Prog02-bas.png)  
+
+y lo guardamos como **Prog02-bas** en los dos formatos que conocemos:
+* `Prog02-bas.tap`
+* `Prog02-bas.rvmstate`
+
+
 
 🚧 TODO 🚧  
 
