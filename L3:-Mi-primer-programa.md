@@ -268,7 +268,6 @@ Si usamos el comando **LIST** vemos el listado del programa, para verificar que 
 
 
 🚧 TODO 🚧  
-* Abriendo un fichero .tap
 * Programando en BASIC desde el PC:
   * programa basic en modo texto
   * convertir a .tap
