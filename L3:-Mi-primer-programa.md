@@ -224,7 +224,21 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 
 ## Cargando un programa BASIC desde fichero .tap
 
-Ahora vamos a realizar el proceso inverso. Partimos de un ZX Spectrum recién **arrancado** y queremos cargar el programa BASIC que se encuentra en el fichero `Prog01-bas.tap`
+Ahora vamos a realizar el proceso inverso. Partimos de un ZX Spectrum recién **arrancado** y queremos cargar el programa BASIC que se encuentra en el fichero `Prog01-bas.tap`. La carga se realiza con la instrucción `LOAD` que se encuentra en la letra `J`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-J-load.svg)  
+
+Partimos de ZX Spectrum recién **arancado**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-01.png)  
+
+Escribimos el comando `LOAD ""`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-02.png)  
+
+y pulsamos **ENTER**. La pantalla se pone en **blanco**. Pinchamos en el icono del reproductor de cassetes en la barra de herramientas y pulsamos el botón de **STOP/EJ**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-03.png)  
 
 🚧 TODO 🚧  
 
