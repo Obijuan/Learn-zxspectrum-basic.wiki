@@ -199,6 +199,16 @@ Nos aparece la nueva cinta creada. Pinchamos en **CLOSE**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-09.png)  
 
+Vemos el reproductor de cintas con la nueva cinta dentro
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-10.png)  
+
+Pulsamos en la tecla de **RECORD** para comenzar la grabación
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-11.png)  
+
+
+
 🚧 TODO 🚧  
 
 
