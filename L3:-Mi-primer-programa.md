@@ -381,8 +381,6 @@ y pulsar **ENTER**. Ahora ya no existe la línea 35
 
 # Programando en BASIC desde el PC
 
-🚧 DEBUG 🚧  
-
 El flujo de trabajo más cómodo es sin duda **escribir** los programas desde el PC, y luego cargarlos en el emulador para su ejecución. Los programas en basic se escriben en un archivo de texto con extensión `.bas`, usando cualquier editor, como por ejemplo el **VSCODE**
 
 ## Editando con el VSCODE
@@ -391,7 +389,9 @@ Desde el VSCODE podemos trabajar con fichero en BASIC de ZX Spectrum (.bas) util
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-01.png)  
 
-Como experimento vamos a crear el programa `prog-04.bas`, que realiza algunas operaciones simples con números
+🚧 DEBUG 🚧  
+
+Como experimento vamos a crear el programa `prog-05.bas`, que realiza algunas operaciones simples con números
 
 ```basic
 10 REM  ==== Prog05.bas ====
