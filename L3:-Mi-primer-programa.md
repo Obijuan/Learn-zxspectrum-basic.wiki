@@ -157,8 +157,6 @@ Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y
 
 # Guardando el estado de la máquina
 
-🚧 DEBUG 🚧  
-
 Para guardar nuestro programa en un fichero y así poder recuperarlo más tarde para continuarlo o modificarlo, lo que hacemos es **grabar el estado de la máquina**. Nos vamos al **menú** de Retro Virtual machine y pinchamos en la opción **Save state**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-01.png)  
@@ -170,6 +168,8 @@ Escribimos el nombre del programa. En nuestro caso es `prog-01-bas.rvmstate`. Es
 Ahora ya podemos, en cualquier momento, **cargar este estado** y continuar exactamente en el mismo punto donde lo habíamos dejado
 
 # Ficheros .tap: Imágenes de cinta
+
+🚧 DEBUG 🚧  
 
 En el ZX Spectrum original, los programas se guardan en una **cinta** de cassette. Estas cintas contiene varios bloques: el nombre del programa, el dibujo de la pantalla, el código máquina, el programa en basic...
 
