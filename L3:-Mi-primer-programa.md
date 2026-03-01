@@ -124,6 +124,14 @@ Pulsamos la tecla `K` para obtener el comando **LIST**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-01.png)  
 
+y pulsamos **ENTER**. Se nos imprime el listado del programa, con sus 3 instrucciones. Pero se hace en la posición actual de la pantalla. La instrucción LIST **NO BORRA LA PANTALLA**, sino que muestra el programa a partir de la línea actual de la pantalla
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-02.png)  
+
+Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y luego un **LIST**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-03.png)  
+
 🚧 TODO 🚧  
 
 
