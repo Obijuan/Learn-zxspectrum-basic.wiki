@@ -26,7 +26,7 @@ Por último, veremos cómo es posible meter programas en BASIC sin necesidad de 
 
 # Instrucción CLS: Borrando la pantalla
 
-Cuando ejecutamos un programa, normalmente queremos que empiece imprimiendo la información en la parte superior, con la pantalla limpia, para que los datos mostrados no se mezclen con los del programa anterior ejecutado
+Cuando **ejecutamos un programa**, normalmente queremos que empiece imprimiendo la información en la parte superior, con la **pantalla limpia**, para que los datos mostrados no se mezclen con los del programa anterior
 
 Para borrar la pantalla utilizamos la **INSTRUCCIÓN CLS** (Clear Screen), que se encuentra en la tecla `V`
 
