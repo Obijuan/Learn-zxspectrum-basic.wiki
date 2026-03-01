@@ -113,6 +113,8 @@ En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se
 
 ¡Hemos ejecutado nuestro primero programa!
 
+# Instrucción LIST: Mostrando el programa
+
 🚧 TODO 🚧  
 
 
