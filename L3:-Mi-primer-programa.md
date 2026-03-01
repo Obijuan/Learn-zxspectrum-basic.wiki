@@ -17,6 +17,7 @@
   * [Instrucción RUN: Ejecutando el programa](#instrucci%C3%B3n-run-ejecutando-el-programa)  
 * [Instrucción LIST: Mostrando el programa](#instrucci%C3%B3n-list-mostrando-el-programa)  
 * [Guardando el estado de la máquina](#guardando-el-estado-de-la-m%C3%A1quina)  
+* [Ficheros .tap: Imágenes de cinta](#ficheros-tap-im%C3%A1genes-de-cinta)  
 
 
 🚧 TODO 🚧  
