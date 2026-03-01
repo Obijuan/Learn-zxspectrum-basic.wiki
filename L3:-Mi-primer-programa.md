@@ -230,8 +230,6 @@ El botón de **RECORD** se queda pulsado, la cinta comienza a **moverse** y en l
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-12.png)  
 
-🚧 DEBUG 🚧  
-
 Desde el Spectrum pulsamos cualquier tecla. Empieza la grabación. En los bordes veremos las típicas líneas características de la carga y grabación de programas en el Spectrum
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-13.png)  
@@ -243,6 +241,8 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 ¡Hemos grabado nuestro programa en formato .tap! Ahora lo podemos abrir con cualquier emulador
 
 ## Cargando un programa BASIC desde fichero .tap
+
+🚧 DEBUG 🚧  
 
 Ahora vamos a realizar el proceso inverso. Partimos de un ZX Spectrum recién **arrancado** y queremos cargar el programa BASIC que se encuentra en el fichero `Prog01-bas.tap`. La carga se realiza con la instrucción `LOAD` que se encuentra en la letra `J`:
 
