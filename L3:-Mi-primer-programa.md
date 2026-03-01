@@ -57,7 +57,7 @@ Vamos a construir nuestro **primer programa**, que hace automáticamente lo que 
 
 Los programas son un conjunto de instrucciones, que se ejecutan secuencialmente, una detrás de otra. Es decir, que **están ordenadas**. Primero se hace una cosa, luego otra, luego otra...
 
-En el lenguaje BASIC este orden se indica escribiendo un **número** delante de la **instrucción**. Siguiendo las instrucciones que hemos puesto, la primera instrucción es `CLS`. La ponemos en la línea 1. Escribimos este comando: `1 CLS`
+En el lenguaje BASIC este orden se indica escribiendo un **número** delante de la **instrucción**. Siguiendo las instrucciones que hemos puesto, la primera instrucción es `CLS`. La ponemos en la **línea 1**, porque es **la primera instrucción**. Escribimos este comando: `1 CLS`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-01.png)  
 
