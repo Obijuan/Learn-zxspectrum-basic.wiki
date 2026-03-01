@@ -375,10 +375,40 @@ El flujo de trabajo más cómodo es sin duda **escribir** los programas desde el
 
 ## Editando con el VSCODE
 
+Desde el VSCODE podemos trabajar con fichero en BASIC de ZX Spectrum (.bas) utilizando la extensión **ZX-BASIC**. Lo único que incluye es resaltado de sintásis
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-01.png)  
+
+Como experimento vamos a crear el programa `prog-04.bas`, que realiza algunas operaciones simples con números
+
+```basic
+10 REM  ==== Prog05.bas ====
+20 CLS
+30 PRINT 1
+40 PRINT 2
+50 PRINT 1+2
+60 PRINT 3*4
+```
+
+Así es como queda en el VSCODE:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-02.png)  
+
+## Convertir el .bas a .tap
+
+Una vez que tenemos el fichero en BASIC en modo texto, hay que generar el fichero `.tap`. Esto lo podemos hacer de varias formas
+
+### Conversión online
+
+La forma más sencilla es utilizar un **conversor online**. Por ejemplo este: https://zx.remysharp.com/bas/
+Copiamos el programa en la página:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-03.png)  
+
+y pulsamos el botón de **.TAP**
+
+
 🚧 TODO 🚧  
-  * programa basic en modo texto
-  * Extension para vscode
-  * convertir a .tap
   * Cargarlo en el emulador
 
 
