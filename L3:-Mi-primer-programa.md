@@ -95,6 +95,10 @@ Para terminar el programa introducimos la última instrucción, para imprimir el
 
 ## Instrucción RUN: Ejecutando el programa
 
+Para que nuestro programa se ejecute hay que utilizar la instrucción **RUN**, que se encuentra en la tecla `R`
+
+
+
 🚧 TODO 🚧  
 
 
