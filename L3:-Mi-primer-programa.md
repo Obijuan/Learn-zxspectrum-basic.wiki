@@ -248,6 +248,12 @@ Vemos la cinta dentro del reproductor. Pulsamos el botón de **PLAY**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-05.png)  
 
+Y se empieza a cargar el programa:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-06.png)  
+
+Cuando termina vemos el nombre del programa en la parte superior y el mensaje de `0 OK, 0:1` en la parte inferior
+
 
 
 🚧 TODO 🚧  
