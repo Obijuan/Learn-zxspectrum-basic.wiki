@@ -1,5 +1,4 @@
-🚧 TODO 🚧  
-(Portada)  
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/portada.svg)   
 
 # L3: Mi primer programa
 
