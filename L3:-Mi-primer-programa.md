@@ -310,8 +310,6 @@ Ahora entre cada instrucción tenemos espacio para meter **10** instrucciones nu
 
 # Ejemplo 3: Prog-03-bas: Añadiendo comentarios
 
-🚧 DEBUG 🚧  
-
 Es importante añadir comentarios a nuestros programas. Se ponen con la instrucción **REM** que ya conocemos. Vamos a insertar un comentario al comienzo, en la **línea 5**, donde pondremos el nombre. Así queda el programa:
 
 ```basic
@@ -332,6 +330,8 @@ Al pulsar **ENTER** la instrucción se inserta en su posición correcta: en este
 Observa que el **cursor vertical** se coloca en la nueva línea insertada
 
 # Editando los programas
+
+🚧 DEBUG 🚧  
 
 Vamos a aprender a modificar los programas, añadiendo nuevas instrucciones, borrando líneas y editando líneas ya existentes. Partimos del programa `Prog04-bas` de la sección anterior y vamos a modificarlo
 
