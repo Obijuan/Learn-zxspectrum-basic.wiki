@@ -173,6 +173,7 @@ Pulsamos **ENTER**. El Spectrum se queda esperando a que preparemos la cinta. Cu
 
 El siguiente paso es **Preparar la cinta**. En la barra de herramientas pinchamos en el icono de la cinta
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-03.png)  
 
 🚧 TODO 🚧  
 
