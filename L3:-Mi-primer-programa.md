@@ -191,7 +191,9 @@ Elegimos el formato. Queremos crear un fichero **.tap**, por lo que pinchamos en
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-07.png)  
 
+Se nos abre un navegador de archivo donde vamos a directorio donde guardar el fichero .tap. Escribimos su nombre: `Prog-01-bas.tap` y pinchamos en **SAVE**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-08.png)  
 
 🚧 TODO 🚧  
 
