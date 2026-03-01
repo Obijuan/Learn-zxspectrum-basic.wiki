@@ -22,6 +22,7 @@
   * [Cargando un programa BASIC desde un fichero .tap](#cargando-un-programa-basic-desde-fichero-tap)  
 * [Ejemplo 2: Prog-02-bas: Líneas 10, 20 y 30](#ejemplo-2-prog-02-bas-l%C3%ADneas-10-20-y-30)  
 * [Ejemplo 3: Prog-03-bas: Añadiendo comentarios](#ejemplo-3-prog-03-bas-a%C3%B1adiendo-comentarios)  
+* [Editando los programas](#editando-los-programas)  
 
 
 🚧 TODO 🚧  
