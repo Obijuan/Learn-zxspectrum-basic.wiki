@@ -289,6 +289,9 @@ y lo guardamos como **Prog02-bas** en los dos formatos que conocemos:
 * `Prog02-bas.tap`
 * `Prog02-bas.rvmstate`
 
+Ahora entre cada instrucción tenemos espacio para meter **10** instrucciones nuevas. Este es el estándar en el lenguaje BASIC. SIEMPRE escribieremos los programas utilizando esta nomenclatura de múltiplos de 10. Y al modificarlos añadiremos las líneas intermedias necesarias
+
+
 
 
 🚧 TODO 🚧  
