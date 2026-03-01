@@ -221,6 +221,8 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 
 ¡Hemos grabado nuestro programa en formato .tap! Ahora lo podemos abrir con cualquier emulador
 
+## Cargando un programa BASIC desde fichero .tap
+
 🚧 TODO 🚧  
 
 
