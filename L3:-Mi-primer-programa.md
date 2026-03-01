@@ -29,6 +29,7 @@
 * [Programando en BASIC desde el PC](#programando-en-basic-desde-el-pc)  
   * [Editando con el VSCODE](#editando-con-el-vscode)  
   * [Convertir el .BAS a .TAP](#convertir-el-bas-a-tap)  
+  * [Conversión mediante la utilidad bas2tap](#conversi%C3%B3n-mediante-la-utilidad-bas2tap)  
 
 
 🚧 TODO 🚧  
