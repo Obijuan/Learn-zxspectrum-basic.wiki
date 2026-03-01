@@ -119,8 +119,6 @@ Para terminar el programa introducimos la última instrucción, para imprimir el
 
 ## Instrucción RUN: Ejecutando el programa
 
-🚧 DEBUG 🚧  
-
 Para que nuestro programa se ejecute hay que utilizar la instrucción **RUN**, que se encuentra en la tecla `R`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-R-run.svg)  
@@ -135,7 +133,9 @@ Al apretar **ENTER** se ejecuta el programa. Se borra la pantalla, se muestran l
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-07.png)  
 
-En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se ha terminado de ejecutar, sin ningún error. El `0 OK` indica que NO hay errores. El número `3` nos dice que la última instrucción que se ha ejecutado es la de la **línea 3**. El `:1` que hay tras el `3` indica que es la primera instrucción de la línea 3. Veremos adelante que en una misma línea podemos situar varias instrucciones 
+🚧 DEBUG 🚧  
+
+En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se ha terminado de ejecutar, sin ningún error. El `0 OK` indica que NO hay errores. El número `3` nos dice que la última instrucción que se ha ejecutado es la de la **línea 3**. El `:1` que hay tras el `3` indica que es la primera instrucción de la línea 3. Veremos más adelante que en una línea podemos situar **varias instrucciones** 
 
 ¡Hemos ejecutado nuestro primero programa!
 
