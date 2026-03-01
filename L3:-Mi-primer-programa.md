@@ -2,8 +2,6 @@
 
 # L3: Mi primer programa
 
-* 🚧 DEBUG 🚧  
-
 * **Objetivos de la sesión**:   
   * Crear un programa con pocas instrucciones
   * Editar programas: añadir, quitar y editar instrucciones
@@ -46,6 +44,8 @@
 
 
 # Introducción
+
+* 🚧 DEBUG 🚧  
 
 Como ya tenemos dominado el teclado, es el momento de escribir nuestro primer programa en BASIC, que consta de varias instrucciones. Aprenderemos a introducirlo y ejecutarlo. Aprovecharemos también para aprender la instrucción **CLS**, que borra la pantalla
 
