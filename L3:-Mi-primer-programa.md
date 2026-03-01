@@ -47,9 +47,9 @@
 
 Como ya tenemos dominado el teclado, es el momento de **escribir nuestro primer programa** en **BASIC**, que consta de varias instrucciones. Aprenderemos a introducirlo y ejecutarlo. Aprovecharemos también para aprender la instrucción **CLS**, que borra la pantalla
 
-🚧 DEBUG 🚧  
+Una vez creado un programa, necesitamos **un mecanismo** para volver a cargarlo si arrancamos el ZX Spectrum o hacemos un reset. Lo que haremos será guardar el programa en una **cinta** (tape), materializada en un archivo con extensión **.tap**. Esta cinta la podemos cargar en cualquier momento para recuperar el programa. Así es como se trabajaba en los años 80
 
-Una vez creado un programa, necesitamos **un mecanismo** para volver a cargarlo si arrancamos el ZX Spectrum o hacemos un reset. Lo que haremos será guardar el programa en una **cinta** (tape), materializada en un archivo con extensión *.tap*. Esta cinta la podemos cargar en cualquier momento para recuperar el programa. Así es como se trabajaba en los años 80
+🚧 DEBUG 🚧  
 
 Sin embargo, ahora tenemos herramientas más potentes. Es posible **guardar el estado** de la máquina en un archivo `*.rvmstate` y abrirlo en cualquier momento. Así tenemos acceso instantáneo a los programas. El único inconveniente de esto es que estos ficheros de estado sólo se pueden abrir con el Retro Virtual Machine. Cada emulador tiene su propio formato y no son compatibles entre ellos. Para intercambiar programas entre ellos es necesario usar fichero `*.tap`
 
