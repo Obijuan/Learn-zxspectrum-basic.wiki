@@ -427,7 +427,9 @@ Así, desde cualquier otro directorio lo puedo invocar:
 
 Para hacer la conversión del programa `prog-05.bas` lo voy a lanzar desde el terminal del VSCODE:
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-07.png)  
 
+Se genera el fichero `prog-05.tap` correctamente
 
 🚧 TODO 🚧  
   * Cargarlo en el emulador
