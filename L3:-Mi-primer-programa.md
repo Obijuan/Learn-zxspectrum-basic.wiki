@@ -31,9 +31,12 @@
   * [Convertir el .BAS a .TAP](#convertir-el-bas-a-tap)  
   * [Conversión mediante la utilidad bas2tap](#conversi%C3%B3n-mediante-la-utilidad-bas2tap)  
   * [Carga del fichero .TAP desde el emulador](#carga-del-fichero-tap-desde-el-emulador)  
-
-
-🚧 TODO 🚧  
+* [Resumen de instrucciones y símbolos dominados](#resumen-de-instrucciones-y-s%C3%ADmbolos-dominados)   
+* [Mapa del teclado conocido](#mapa-del-teclado-conocido)  
+* [Conclusiones](#conclusiones)  
+* [Autor](#autor)  
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)  
 
 
 # Introducción
