@@ -419,7 +419,15 @@ La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/b
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-05.png)  
 
-Aparecen algunos Warnings pero se genera correctamente el ejecutable **bas2tap** que copiamos a un directorio del path, para que esté accesible
+Aparecen algunos Warnings pero se genera correctamente el ejecutable **bas2tap** que copiamos a un directorio del path, para que esté accesible. Yo lo dejo metido en `/home/obijuan/.local/bin/`, que lo tengo accesible desde el path
+
+Así, desde cualquier otro directorio lo puedo invocar:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-06.png)  
+
+Para hacer la conversión del programa `prog-05.bas` lo voy a lanzar desde el terminal del VSCODE:
+
+
 
 🚧 TODO 🚧  
   * Cargarlo en el emulador
