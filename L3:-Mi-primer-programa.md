@@ -92,6 +92,8 @@ Para terminar el programa introducimos la última instrucción, para imprimir el
 
 ¡Ya tenemos el programa listo!
 
+## Instrucción RUN: Ejecutando el programa
+
 🚧 TODO 🚧  
 
 
