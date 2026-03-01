@@ -116,6 +116,14 @@ En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se
 
 # Instrucción LIST: Mostrando el programa
 
+Al ejecutar el programa la pantalla se ha borrado y se ha mostrado nueva información. En nuestro caso los números 1 y 2. El listado del programa **ha desaparecido**. Si queremos volver a verlo hay que ejecutar la instrucción **LIST**, que se encuentra en la tecla `K`:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-K-list.svg)  
+
+Pulsamos la tecla `K` para obtener el comando **LIST**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-01.png)  
+
 🚧 TODO 🚧  
 
 
