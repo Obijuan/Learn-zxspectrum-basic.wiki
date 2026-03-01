@@ -44,6 +44,24 @@ Pulsamos **ENTER**, se ejecuta el comando y **la pantalla se borra**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/cls-03.png)  
 
+# Primer programa: Imprimiendo los numeros 1 y 2
+
+Vamos a construir nuestro **primer programa**, que hace automáticamente lo que hemos hecho en el apartado anterior: **imprimir los números 1 y 2** en líneas diferentes. Sabemos cómo hacerlo comando a comando:
+
+1. Borramos la pantalla para empezar en una pantalla limpia: `CLS`
+2. Imprimimos el número 1: `PRINT 1`
+3. Imprimimos el número 2: `PRINT 2`
+
+## Números de línea
+
+Los programas son un conjunto de instrucciones, que se ejecutan secuencialmente, una detrás de otra. Es decir, que **están ordenadas**. Primero se hace una cosa, luego otra, luego otra...
+
+En el lenguaje BASIC este orden se indica escribiendo un **número** delante de la **instrucción**. Siguiendo las instrucciones que hemos puesto, la primera instrucción es `CLS`. La ponemos en la línea 1. Escribimos este comando: `1 CLS`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-01.png)  
+
+
+
 🚧 TODO 🚧  
 
 
