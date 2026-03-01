@@ -410,8 +410,6 @@ Una vez que tenemos el fichero en BASIC en modo texto, hay que generar el ficher
 
 ### Conversión online
 
-🚧 DEBUG 🚧  
-
 La forma más sencilla es utilizar un **conversor online**. Por ejemplo este: https://zx.remysharp.com/bas/  
 Copiamos el programa en la página:
 
@@ -424,6 +422,8 @@ y pulsamos el botón de **.TAP**. Escribimos el nombre del programa (sin extensi
 El fichero se descarga: `prog-05.tap`
 
 ### Conversión mediante la utilidad bas2tap
+
+🚧 DEBUG 🚧  
 
 La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/bas2tap), que convierte el fichero de basic en el fichero de cinta. En el respositorio están las fuentes, que tenemos que compilar. Nos descargamos el archivo .zip con el repositorio y ejecutamos make para compilar
 
