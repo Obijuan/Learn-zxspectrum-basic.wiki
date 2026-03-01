@@ -179,6 +179,16 @@ En la parte derecha aparece el **reproductor de cintas**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-04.png)  
 
+Con el ratón pinchamos en la tecla de **PAUSE**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-05.png)  
+
+Se nos abre una nueva ventana con más opciones. Ahora pulsamos en **NEW** para crear una **cinta nueva**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-06.png)  
+
+
+
 🚧 TODO 🚧  
 
 
