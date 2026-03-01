@@ -167,7 +167,6 @@ Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog
 
 
 🚧 TODO 🚧  
-* Grabación a fichero .tap
 * Abriendo un fichero .tap
 * Programando en BASIC desde el PC:
   * programa basic en modo texto
