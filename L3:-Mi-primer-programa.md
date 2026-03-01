@@ -101,13 +101,13 @@ El cursor de la parte inferior muestra una `K` para indicar que estamos en **mod
 
 ## Añadiendo la segunda instrucción
 
-🚧 DEBUG 🚧  
-
 Vamos a introducir la segunda instrucción, que imprime el número 1. Como la queremos poner a continuación de la instrucción 1, usamos la **linea 2**. Escribimos: `2 PRINT 1`, y pulsamos **ENTER**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-04.png)  
 
-La nueva instrucción se coloca debajo de la anterior, porque hemos puesto un número de línea mayor. El programa **SIEMPRE** se mustra de forma ordenada, de la líneas menores a las mayores
+🚧 DEBUG 🚧  
+
+La nueva instrucción se coloca debajo de la anterior, porque hemos puesto un número de línea mayor. El programa **SIEMPRE** se muestra de forma ordenada, de la líneas menores a las mayores
 
 Observamos cómo el **CURSOR VERTICAL** ahora está señalando a **la instrucción 2** que es la última que hemos introducido
 
