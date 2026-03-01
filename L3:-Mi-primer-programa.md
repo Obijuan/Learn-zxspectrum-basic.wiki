@@ -345,8 +345,6 @@ Pulsamos **ENTER**. Se añade la nueva línea:
 
 ## Modificando una línea
 
-🚧 DEBUG 🚧  
-
 Supongamos que queremos modicar la **línea 5**, para cambiar el nombre del programa. Ahora es `Prog04-bas`. Pulsamos en la tecla de la flecha hacia arriba hasta situar el **cursor vertical** sobre la línea 5
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-03.png)  
@@ -368,6 +366,8 @@ y pulsamos **ENTER**. La nueva línea queda modificada
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-07.png)  
 
 ## Borrando una línea
+
+🚧 DEBUG 🚧  
 
 Para aprender a borrar líneas vamos a insertar primero una nueva línea, para luego borrarla. Escribimos: `35 REM Linea a borrar`. El programa nos queda así:
 
