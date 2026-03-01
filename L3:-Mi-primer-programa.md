@@ -371,12 +371,10 @@ y pulsar **ENTER**. Ahora ya no existe la línea 35
 
 # Programando en BASIC desde el PC
 
-🚧 TODO 🚧  
-
-
 
 🚧 TODO 🚧  
   * programa basic en modo texto
+  * Extension para vscode
   * convertir a .tap
   * Cargarlo en el emulador
 
