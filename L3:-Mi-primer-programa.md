@@ -164,6 +164,16 @@ Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog
 
 En el ZX Spectrum escribimos esta instrucción: `SAVE "Prog01"`
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-01.png)  
+
+El nombre `Prog01` es el que se va a grabar dentro de la cinta. NO es el nombre del fichero en el PC  
+Pulsamos **ENTER**. El Spectrum se queda esperando a que preparemos la cinta. Cuando estemos listo hay que apretar cualquier tecla
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-02.png)  
+
+El siguiente paso es **Preparar la cinta**. En la barra de herramientas pinchamos en el icono de la cinta
+
+
 🚧 TODO 🚧  
 
 
