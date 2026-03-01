@@ -24,6 +24,7 @@
 * [Ejemplo 3: Prog-03-bas: Añadiendo comentarios](#ejemplo-3-prog-03-bas-a%C3%B1adiendo-comentarios)  
 * [Editando los programas](#editando-los-programas)  
   * [Editando los programas](#a%C3%B1adiendo-l%C3%ADneas)  
+  * [Modificando una línea](#modificando-una-l%C3%ADnea)  
 
 
 
