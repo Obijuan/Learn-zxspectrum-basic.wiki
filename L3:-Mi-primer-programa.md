@@ -389,8 +389,6 @@ Desde el VSCODE podemos trabajar con fichero en BASIC de ZX Spectrum (.bas) util
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-01.png)  
 
-🚧 DEBUG 🚧  
-
 Como experimento vamos a crear el programa `prog-05.bas`, que realiza algunas operaciones simples con números
 
 ```basic
@@ -407,6 +405,8 @@ Así es como queda en el VSCODE:
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-02.png)  
 
 ## Convertir el .bas a .tap
+
+🚧 DEBUG 🚧  
 
 Una vez que tenemos el fichero en BASIC en modo texto, hay que generar el fichero `.tap`. Esto lo podemos hacer de varias formas
 
