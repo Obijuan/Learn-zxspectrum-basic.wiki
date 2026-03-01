@@ -81,6 +81,10 @@ Vamos a introducir la segunda instrucción, que imprime el número 1. Como la qu
 
 La nueva instrucción se coloca debajo de la anterior, porque hemos puesto un número de línea mayor. El programa **SIEMPRE** se mustra de forma ordenada, de la líneas menores a las mayores
 
+Observamos cómo el **CURSOR VERTICAL** ahora está señalando a **la instrucción 2** que es la última que hemos introducido
+
+## Completando el programa
+
 🚧 TODO 🚧  
 
 
