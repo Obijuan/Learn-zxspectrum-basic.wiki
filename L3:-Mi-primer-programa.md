@@ -173,7 +173,7 @@ Ahora ya podemos, en cualquier momento, **cargar este estado** y continuar exact
 
 En el ZX Spectrum original, los programas se guardan en una **cinta** de cassette. Estas cintas contiene varios bloques: el nombre del programa, el dibujo de la pantalla, el código máquina, el programa en basic...
 
-Los ficheros con extensión `.tap` representan una **cinta virtual**. Contienen los mismo bloques y la misma información que la cinta, pero directamente en binario (no hay sonido grabados en ellas). Esto nos permite grabar nuestros programas en un archivo .tap, y luego leerlos, de manera **muy rápida**
+Los ficheros con extensión `.tap` representan una **cinta virtual**. Contienen los mismo bloques y la misma información que la cinta, pero directamente en **digital** (no hay sonido grabados en ellas). Esto nos permite grabar nuestros programas en un archivo .tap, y luego leerlos, de manera **muy rápida**
 
 La ventaja de los ficheros **.tap** es que son **estándares**, y que se pueden utilizar **con cualquier emulador**
 
