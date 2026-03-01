@@ -155,7 +155,7 @@ Los ficheros con extensión `.tap` representan una **cinta virtual**. Contienen 
 
 La ventaja de los ficheros **.tap** es que son **estándares**, y que se pueden utilizar **con cualquier emulador**
 
-## Grabando un programa en fichero .tap
+## Grabando un programa BASIC en un fichero .tap
 
 
 
