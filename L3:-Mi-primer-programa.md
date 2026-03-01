@@ -224,6 +224,8 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 
 ## Cargando un programa BASIC desde fichero .tap
 
+Ahora vamos a realizar el proceso inverso. Partimos de un ZX Spectrum recién **arrancado** y queremos cargar el programa BASIC que se encuentra en el fichero `Prog01-bas.tap`
+
 🚧 TODO 🚧  
 
 
