@@ -406,13 +406,13 @@ Así es como queda en el VSCODE:
 
 ## Convertir el .bas a .tap
 
-🚧 DEBUG 🚧  
-
 Una vez que tenemos el fichero en BASIC en modo texto, hay que generar el fichero `.tap`. Esto lo podemos hacer de varias formas
 
 ### Conversión online
 
-La forma más sencilla es utilizar un **conversor online**. Por ejemplo este: https://zx.remysharp.com/bas/
+🚧 DEBUG 🚧  
+
+La forma más sencilla es utilizar un **conversor online**. Por ejemplo este: https://zx.remysharp.com/bas/  
 Copiamos el programa en la página:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-03.png)  
