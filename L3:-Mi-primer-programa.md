@@ -135,6 +135,11 @@ Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y
 
 # Guardando el estado de la máquina
 
+Para guardar nuestro programa en un fichero y así poder recuperarlo más tarde para continuarlo o modificarlo, lo que hacemos es **grabar el estado de la máquina**. Nos vamos al **menú** de Retro Virtual machine y pinchamos en la opción **Save state**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-01.png)  
+
+
 🚧 TODO 🚧  
 
 
