@@ -415,6 +415,8 @@ El fichero se descarga: `prog-05.tap`
 
 ### Conversión mediante la utilidad bas2tap
 
+La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/bas2tap), que convierte el fichero de basic en el fichero de cinta
+
 🚧 TODO 🚧  
   * Cargarlo en el emulador
 
