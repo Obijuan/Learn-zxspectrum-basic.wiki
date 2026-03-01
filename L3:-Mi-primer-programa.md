@@ -111,8 +111,6 @@ Observamos cómo el **CURSOR VERTICAL** ahora está señalando a **la instrucci�
 
 ## Completando el programa
 
-🚧 DEBUG 🚧  
-
 Para terminar el programa introducimos la última instrucción, para imprimir el número 2. La situamos debajo de la anterior, en la **línea 3**. Tecleamos: `3 PRINT 2`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-05.png)  
@@ -120,6 +118,8 @@ Para terminar el programa introducimos la última instrucción, para imprimir el
 ¡Ya tenemos el programa listo!
 
 ## Instrucción RUN: Ejecutando el programa
+
+🚧 DEBUG 🚧  
 
 Para que nuestro programa se ejecute hay que utilizar la instrucción **RUN**, que se encuentra en la tecla `R`
 
