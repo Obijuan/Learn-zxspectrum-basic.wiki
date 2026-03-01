@@ -32,12 +32,23 @@ Para borrar la pantalla utilizamos la **INSTRUCCIÓN CLS** (Clear Screen), que s
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-v-cls.svg)   
 
+Supongamos que hemos impreso los números 1 y 2 en la pantalla, como hemos hecho en la sesión anterior:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/cls-01.png)  
+
+Ahora queremos borrar la pantalla. Pulsamos la tecla `V` para que aparezca la instrucción **CLS**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/cls-02.png)  
+
+Pulsamos **ENTER**, se ejecuta el comando y **la pantalla se borra**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/cls-03.png)  
+
 🚧 TODO 🚧  
 
 
 
 🚧 TODO 🚧  
-* La instrucción CLS
 * Mi primer programa: Impresión de numeros 1 y 2
 * Guardando el esado de la máquina
 * Grabación a fichero .tap
