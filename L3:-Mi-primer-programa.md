@@ -273,7 +273,7 @@ Esta es la pinta que tiene nuestro **primer programa**:
 3 PRINT 2
 ```
 
-Pero tiene un **problema**. Si ahora quisiéramos añadir una instrucción nueva entre la que está en la línea 1 y la línea 2... ¿Qué número de liea le asignamos?. Los números de línea tienen que ser **número enteros**. Por tanto no podemos usar como número de línea 1.5
+Pero tiene un **problema**. Si ahora quisiéramos añadir una instrucción nueva entre la que está en la línea 1 y la línea 2... ¿Qué número de línea le asignamos?. Los números de línea tienen que ser **número enteros**. Por tanto no podemos usar como número de línea 1.5
 
 La solución es **escribir** los programas usando **números de línea múltiplos de 10**. Así que el programa anterior lo reescribimos de esta otra manera:
 
