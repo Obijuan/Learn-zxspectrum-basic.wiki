@@ -139,6 +139,9 @@ Para guardar nuestro programa en un fichero y así poder recuperarlo más tarde 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-01.png)  
 
+Escribimos el nombre del programa. En nuestro caso es `prog-01-bas.rvmstate`. Es importante poner la extensión `.rvmstate`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-02.png)  
 
 🚧 TODO 🚧  
 
