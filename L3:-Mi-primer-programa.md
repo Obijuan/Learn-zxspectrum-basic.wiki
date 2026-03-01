@@ -86,6 +86,12 @@ Observamos cómo el **CURSOR VERTICAL** ahora está señalando a **la instrucci�
 
 ## Completando el programa
 
+Para terminar el programa introducimos la última instrucción, para imprimir el número 2. La situamos debajo de la anterior, en la **línea 3**. Tecleamos: `3 PRINT 2`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-05.png)  
+
+¡Ya tenemos el programa listo!
+
 🚧 TODO 🚧  
 
 
