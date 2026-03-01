@@ -423,8 +423,6 @@ El fichero se descarga: `prog-05.tap`
 
 ### Conversión mediante la utilidad bas2tap
 
-🚧 DEBUG 🚧  
-
 La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/bas2tap), que convierte el **fichero de basic** en el **fichero de cinta**. En el respositorio están las fuentes, que tenemos que compilar. Nos descargamos el archivo **.zip** con el repositorio y ejecutamos **make** para compilar
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-05.png)  
@@ -442,6 +440,8 @@ Para hacer la conversión del programa `prog-05.bas` lo voy a lanzar desde el te
 Se genera el fichero `prog-05.tap` correctamente
 
 ## Carga del fichero .tap desde el emulador
+
+🚧 DEBUG 🚧  
 
 El último paso es cargar el fichero *.tap* en el emulador, que ya lo sabemos hacer
 
