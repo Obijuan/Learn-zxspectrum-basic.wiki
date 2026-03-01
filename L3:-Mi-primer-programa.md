@@ -75,8 +75,6 @@ Pulsamos **ENTER**, se ejecuta el comando y **la pantalla se borra**
 
 # Primer programa: Imprimiendo los numeros 1 y 2
 
-🚧 DEBUG 🚧  
-
 Vamos a construir nuestro **primer programa**, que hace automáticamente lo que hemos hecho en el apartado anterior: **imprimir los números 1 y 2** en líneas diferentes. Sabemos cómo hacerlo comando a comando:
 
 1. Borramos la pantalla para empezar en una pantalla limpia: `CLS`
@@ -84,6 +82,8 @@ Vamos a construir nuestro **primer programa**, que hace automáticamente lo que 
 3. Imprimimos el número 2: `PRINT 2`
 
 ## Números de línea
+
+🚧 DEBUG 🚧  
 
 Los programas son un conjunto de instrucciones, que se ejecutan secuencialmente, una detrás de otra. Es decir, que **están ordenadas**. Primero se hace una cosa, luego otra, luego otra...
 
