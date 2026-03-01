@@ -282,8 +282,6 @@ Si usamos el comando **LIST** vemos el listado del programa, para verificar que 
 
 # Ejemplo 2: Prog-02-bas: Líneas 10, 20 y 30
 
-🚧 DEBUG 🚧  
-
 Esta es la pinta que tiene nuestro **primer programa**:
 
 ```basic
@@ -311,6 +309,8 @@ y lo guardamos como **Prog02-bas** en los dos formatos que conocemos:
 Ahora entre cada instrucción tenemos espacio para meter **10** instrucciones nuevas. Este es el estándar en el lenguaje BASIC. SIEMPRE escribieremos los programas utilizando esta nomenclatura de múltiplos de 10. Y al modificarlos añadiremos las líneas intermedias necesarias
 
 # Ejemplo 3: Prog-03-bas: Añadiendo comentarios
+
+🚧 DEBUG 🚧  
 
 Es importante añadir comentarios a nuestros programas. Se ponen con la instrucción **REM** que ya conocemos. Vamos a insertar un comentario al comienzo, en la **línea 5**, donde pondremos el nombre. Así queda el programa:
 
