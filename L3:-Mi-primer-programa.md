@@ -240,6 +240,16 @@ y pulsamos **ENTER**. La pantalla se pone en **blanco**. Pinchamos en el icono d
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-03.png)  
 
+Ahora seleccionamos el fichero a carga: `Prog01-bas.tap` y pichamos en **OPEN**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-04.png)  
+
+Vemos la cinta dentro del reproductor. Pulsamos el botón de **PLAY**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-05.png)  
+
+
+
 🚧 TODO 🚧  
 
 
