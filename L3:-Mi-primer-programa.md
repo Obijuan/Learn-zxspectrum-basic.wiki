@@ -425,7 +425,7 @@ El fichero se descarga: `prog-05.tap`
 
 🚧 DEBUG 🚧  
 
-La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/bas2tap), que convierte el **fichero de basic** en el **fichero de cinta**. En el respositorio están las fuentes, que tenemos que compilar. Nos descargamos el archivo .zip con el repositorio y ejecutamos make para compilar
+La otra alternativa es usar el programa [bas2tap](https://github.com/speccyorg/bas2tap), que convierte el **fichero de basic** en el **fichero de cinta**. En el respositorio están las fuentes, que tenemos que compilar. Nos descargamos el archivo **.zip** con el repositorio y ejecutamos **make** para compilar
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-05.png)  
 
