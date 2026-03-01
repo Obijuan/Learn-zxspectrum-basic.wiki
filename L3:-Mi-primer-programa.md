@@ -175,6 +175,10 @@ El siguiente paso es **Preparar la cinta**. En la barra de herramientas pinchamo
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-03.png)  
 
+En la parte derecha aparece el **reproductor de cintas**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-04.png)  
+
 🚧 TODO 🚧  
 
 
