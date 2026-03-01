@@ -333,6 +333,26 @@ Pulsamos **ENTER**. Se añade la nueva línea:
 
 ## Modificando una línea
 
+Supongamos que queremos modicar la **línea 5**, para cambiar el nombre del programa. Ahora es `Prog04-bas`. Pulsamos en la tecla de la flecha hacia arriba hasta situar el **cursor vertical** sobre la línea 5
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-03.png)  
+
+Ahora apretamos la tecla **EDIT**, que en el PC se corresponde con la tecla **TAB**. La línea 5 pasa a la zona inferior, donde la podemos modificar
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-04.png)  
+
+Desplazamos el cursor hacia la derecha para llegar al nombre del programa
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-05.png)  
+
+Realizamos el cambio:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-06.png)  
+
+y pulsamos **ENTER**. La nueva línea queda modificada
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-07.png)  
+
 🚧 TODO 🚧  
 
 
