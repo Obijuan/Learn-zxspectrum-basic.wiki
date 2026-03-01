@@ -132,12 +132,13 @@ Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-03.png)  
 
-🚧 TODO 🚧  
-
-
+# Guardando el estado de la máquina
 
 🚧 TODO 🚧  
-* Guardando el esado de la máquina
+
+
+
+🚧 TODO 🚧  
 * Grabación a fichero .tap
 * Abriendo un fichero .tap
 * Programando en BASIC desde el PC:
