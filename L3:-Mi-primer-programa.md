@@ -133,13 +133,13 @@ Al apretar **ENTER** se ejecuta el programa. Se borra la pantalla, se muestran l
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-07.png)  
 
-🚧 DEBUG 🚧  
-
 En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se ha terminado de ejecutar, sin ningún error. El `0 OK` indica que NO hay errores. El número `3` nos dice que la última instrucción que se ha ejecutado es la de la **línea 3**. El `:1` que hay tras el `3` indica que es la primera instrucción de la línea 3. Veremos más adelante que en una línea podemos situar **varias instrucciones** 
 
 ¡Hemos ejecutado nuestro primero programa!
 
 # Instrucción LIST: Mostrando el programa
+
+🚧 DEBUG 🚧  
 
 Al ejecutar el programa la pantalla se ha borrado y se ha mostrado nueva información. En nuestro caso los números 1 y 2. El listado del programa **ha desaparecido**. Si queremos volver a verlo hay que ejecutar la instrucción **LIST**, que se encuentra en la tecla `K`:
 
