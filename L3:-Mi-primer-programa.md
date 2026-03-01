@@ -18,6 +18,7 @@
 * [Instrucción LIST: Mostrando el programa](#instrucci%C3%B3n-list-mostrando-el-programa)  
 * [Guardando el estado de la máquina](#guardando-el-estado-de-la-m%C3%A1quina)  
 
+
 🚧 TODO 🚧  
 
 
@@ -144,6 +145,8 @@ Escribimos el nombre del programa. En nuestro caso es `prog-01-bas.rvmstate`. Es
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-02.png)  
 
 Ahora ya podemos, en cualquier momento, **cargar este estado** y continuar exactamente en el mismo punto donde lo habíamos dejado
+
+# Ficheros .tap: Imágenes de cinta
 
 🚧 TODO 🚧  
 
