@@ -187,6 +187,10 @@ Se nos abre una nueva ventana con más opciones. Ahora pulsamos en **NEW** para 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-06.png)  
 
+Elegimos el formato. Queremos crear un fichero **.tap**, por lo que pinchamos en la cinta que pone **TAP**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-07.png)  
+
 
 
 🚧 TODO 🚧  
