@@ -30,6 +30,8 @@ Cuando **ejecutamos un programa**, normalmente queremos que empiece imprimiendo 
 
 Para borrar la pantalla utilizamos la **INSTRUCCIÓN CLS** (Clear Screen), que se encuentra en la tecla `V`
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-v-cls.svg)   
+
 🚧 TODO 🚧  
 
 
