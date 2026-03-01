@@ -19,6 +19,7 @@
 * [Guardando el estado de la máquina](#guardando-el-estado-de-la-m%C3%A1quina)  
 * [Ficheros .tap: Imágenes de cinta](#ficheros-tap-im%C3%A1genes-de-cinta)  
   * [Grabando un programa basic en un fichero .tap](#grabando-un-programa-basic-en-un-fichero-tap)   
+  * [Cargando un programa BASIC desde un fichero .tap](#cargando-un-programa-basic-desde-fichero-tap)  
 
 
 🚧 TODO 🚧  
