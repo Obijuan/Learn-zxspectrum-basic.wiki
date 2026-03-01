@@ -143,6 +143,8 @@ Escribimos el nombre del programa. En nuestro caso es `prog-01-bas.rvmstate`. Es
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-state-02.png)  
 
+Ahora ya podemos, en cualquier momento, **cargar este estado** y continuar exactamente en el mismo punto donde lo habíamos dejado
+
 🚧 TODO 🚧  
 
 
