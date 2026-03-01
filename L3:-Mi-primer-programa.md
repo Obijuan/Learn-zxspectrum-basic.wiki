@@ -65,9 +65,13 @@ Pulsamos **ENTER**. La instrucción CLS **NO SE EJECUTA**, sino que se **ALMACEN
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-02.png)  
 
-En la izquierda vemos el **Número de línea**. A cotinuación el símbolo `>` que indica que es la **instrucción actual**. Es decir, es la última que se acaba de introducir. Es una **flecha** que nos permite señalar una instrucción concreta de nuestro programa. Y por último tenemos la instrucción **CLS**
+En la izquierda vemos el **Número de línea**. A cotinuación el símbolo `>` que indica que es la **instrucción actual**. Es decir, es la última que se acaba de introducir. Es una **flecha** que nos permite señalar una instrucción concreta de nuestro programa. La llamamos **CURSOR**. Para diferenciarla del otro Cursor, a veces usaremos el término **CURSOR VERTICAL**. Y por último tenemos la instrucción **CLS**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-03.png)  
 
+El cursor de la parte inferior muestra una `K` para indicar que estamos en **modo instrucción**: listos para introducir la siguiente instrucción
+
+## Añadiendo la segunda instrucción
 
 🚧 TODO 🚧  
 
