@@ -139,8 +139,6 @@ En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se
 
 # Instrucción LIST: Mostrando el programa
 
-🚧 DEBUG 🚧  
-
 Al ejecutar el programa la pantalla se ha borrado y se ha mostrado nueva información. En nuestro caso los números 1 y 2. El listado del programa **ha desaparecido**. Si queremos volver a verlo hay que ejecutar la instrucción **LIST**, que se encuentra en la tecla `K`:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-K-list.svg)  
@@ -158,6 +156,8 @@ Por eso, normalmente, para mostrar programas cortos primero hacemos un **CLS** y
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/list-03.png)  
 
 # Guardando el estado de la máquina
+
+🚧 DEBUG 🚧  
 
 Para guardar nuestro programa en un fichero y así poder recuperarlo más tarde para continuarlo o modificarlo, lo que hacemos es **grabar el estado de la máquina**. Nos vamos al **menú** de Retro Virtual machine y pinchamos en la opción **Save state**
 
