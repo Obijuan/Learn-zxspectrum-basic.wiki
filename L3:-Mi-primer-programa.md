@@ -55,8 +55,6 @@ Por último, veremos cómo es posible meter programas en BASIC sin necesidad de 
 
 # Instrucción CLS: Borrando la pantalla
 
-🚧 DEBUG 🚧  
-
 Cuando **ejecutamos un programa**, normalmente queremos que empiece imprimiendo la información en la parte superior, con la **pantalla limpia**, para que los datos mostrados no se mezclen con los del programa anterior
 
 Para borrar la pantalla utilizamos la **INSTRUCCIÓN CLS** (Clear Screen), que se encuentra en la tecla `V`
@@ -76,6 +74,8 @@ Pulsamos **ENTER**, se ejecuta el comando y **la pantalla se borra**
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/cls-03.png)  
 
 # Primer programa: Imprimiendo los numeros 1 y 2
+
+🚧 DEBUG 🚧  
 
 Vamos a construir nuestro **primer programa**, que hace automáticamente lo que hemos hecho en el apartado anterior: **imprimir los números 1 y 2** en líneas diferentes. Sabemos cómo hacerlo comando a comando:
 
