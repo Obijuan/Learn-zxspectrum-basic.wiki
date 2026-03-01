@@ -12,6 +12,7 @@
 * [Instrucción CLS: Borrando la pantalla](#instrucci%C3%B3n-cls-borrando-la-pantalla)  
 * [Primer programa: Imprimiendo los números 1 y 2](#primer-programa-imprimiendo-los-numeros-1-y-2)  
   * [Números de línea](#n%C3%BAmeros-de-l%C3%ADnea)  
+  * [Añadiendo la segunda instrucción](#a%C3%B1adiendo-la-segunda-instrucci%C3%B3n)  
 
 🚧 TODO 🚧  
 
