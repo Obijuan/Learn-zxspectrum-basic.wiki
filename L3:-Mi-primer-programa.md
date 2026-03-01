@@ -367,8 +367,6 @@ y pulsamos **ENTER**. La nueva línea queda modificada
 
 ## Borrando una línea
 
-🚧 DEBUG 🚧  
-
 Para aprender a borrar líneas vamos a insertar primero una nueva línea, para luego borrarla. Escribimos: `35 REM Linea a borrar`. El programa nos queda así:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-08.png)  
@@ -382,6 +380,8 @@ y pulsar **ENTER**. Ahora ya no existe la línea 35
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-10.png)  
 
 # Programando en BASIC desde el PC
+
+🚧 DEBUG 🚧  
 
 El flujo de trabajo más cómodo es sin duda **escribir** los programas desde el PC, y luego cargarlos en el emulador para su ejecución. Los programas en basic se escriben en un archivo de texto con extensión `.bas`, usando cualquier editor, como por ejemplo el **VSCODE**
 
