@@ -160,6 +160,8 @@ La ventaja de los ficheros **.tap** es que son **estándares**, y que se pueden 
 
 Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog-01-bas.tap`. Para que el spectrum envíe los datos a la cinta, a través del **cable de audio**, se utiliza la instrucción `SAVE`, que se encuentra en la tecla `S`
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-S-save.svg)  
+
 🚧 TODO 🚧  
 
 
