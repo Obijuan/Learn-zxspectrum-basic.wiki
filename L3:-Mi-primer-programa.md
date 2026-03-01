@@ -97,7 +97,21 @@ Para terminar el programa introducimos la última instrucción, para imprimir el
 
 Para que nuestro programa se ejecute hay que utilizar la instrucción **RUN**, que se encuentra en la tecla `R`
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-R-run.svg)  
 
+ Esta instrucción NO forma parte de nuestro programa. Es la instrucción que utilizamos para decirle al intérprete de BASIC que debe ejectar nuestro programa
+
+Pulsamos la tecla `R` para que aparezca **RUN**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-06.png)  
+
+Al apretar **ENTER** se ejecuta el programa. Se borra la pantalla, se muestran los números 1 y 2 y termina
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-07.png)  
+
+En la parte inferior vemos el mensaje `0 OK, 3:1`, que indica que el programa se ha terminado de ejecutar, sin ningún error. El `0 OK` indica que NO hay errores. El número `3` nos dice que la última instrucción que se ha ejecutado es la de la **línea 3**. El `:1` que hay tras el `3` indica que es la primera instrucción de la línea 3. Veremos adelante que en una misma línea podemos situar varias instrucciones 
+
+¡Hemos ejecutado nuestro primero programa!
 
 🚧 TODO 🚧  
 
