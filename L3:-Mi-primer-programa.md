@@ -431,8 +431,12 @@ Para hacer la conversión del programa `prog-05.bas` lo voy a lanzar desde el te
 
 Se genera el fichero `prog-05.tap` correctamente
 
+## Carga del fichero .tap desde el emulador
+
+El último paso es cargar el fichero *.tap* en el emulador. Esto ya lo sabemos hacer
+
 🚧 TODO 🚧  
-  * Cargarlo en el emulador
+
 
 
 
