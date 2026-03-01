@@ -461,10 +461,9 @@ Estas son las instrucciones que hemos aprendido en esta sesión
 
 # Conclusiones
 
-🚧 DEBUG 🚧  
+Ya sabemos cómo crear programas, ejecutarlos, listarlos, modificarlos, grabarlos y cargarlos. Los sabemos crear dentro del emulador, como se hacía antaño, pero también sabemos cómo hacerlo desde el PC, usando un editor de textos moderno. A partir del archivo de texto en basic creamos el fichero de cinta *.tap* y lo cargamos en el emulador
 
-🚧 TODO 🚧  
-
+Lo que queda por hacer es aprender el funcionamiento del resto de instrucciones BASIC, y cómo combinarlas astutamente para construir los programas que queramos
 
 # Autor  
 * [Juan González-Gómez](https://obijuan.github.io/) (Obijuan)
