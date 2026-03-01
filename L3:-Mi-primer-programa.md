@@ -23,6 +23,12 @@ Sin embargo, ahora tenemos herramientas más potentes. Es posible **guardar el e
 
 Por último, veremos cómo es posible meter programas en BASIC sin necesidad de teclearlos en el ZX Spectrum. Los escribimos en un archivo de texto en el PC, los convertimos a fichero `*.tap` y lo cargamos. Este flujo de trabajo es mejor, ya que no hace falta conocer todos los detalles del teclado del ZX Spectrum
 
+# Instrucción CLS: Borrando la pantalla
+
+🚧 TODO 🚧  
+
+
+
 🚧 TODO 🚧  
 * La instrucción CLS
 * Mi primer programa: Impresión de numeros 1 y 2
@@ -33,5 +39,7 @@ Por último, veremos cómo es posible meter programas en BASIC sin necesidad de 
   * programa basic en modo texto
   * convertir a .tap
   * Cargarlo en el emulador
+
+
 
 
