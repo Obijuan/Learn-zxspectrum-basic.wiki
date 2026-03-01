@@ -51,11 +51,11 @@ Una vez creado un programa, necesitamos **un mecanismo** para volver a cargarlo 
 
 Sin embargo, ahora tenemos herramientas más potentes. Es posible **guardar el estado** de la máquina en un archivo `*.rvmstate` y abrirlo en cualquier momento. Así tenemos **acceso instantáneo** a los programas. El único inconveniente es que estos **ficheros de estado** sólo se pueden abrir con el **Retro Virtual Machine**. Cada **emulador** tiene **su propio formato** y no son compatibles. Para intercambiar programas entre ellos es necesario usar fichero `*.tap`
 
-🚧 DEBUG 🚧  
-
 Por último, veremos cómo es posible meter programas en BASIC sin necesidad de teclearlos en el ZX Spectrum. Los escribimos en **un archivo de texto en el PC**, los convertimos a fichero `*.tap` y los cargamos. Este flujo de trabajo es mejor, ya que no hace falta conocer todos los detalles del teclado del ZX Spectrum
 
 # Instrucción CLS: Borrando la pantalla
+
+🚧 DEBUG 🚧  
 
 Cuando **ejecutamos un programa**, normalmente queremos que empiece imprimiendo la información en la parte superior, con la **pantalla limpia**, para que los datos mostrados no se mezclen con los del programa anterior
 
