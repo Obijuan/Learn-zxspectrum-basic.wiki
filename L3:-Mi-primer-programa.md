@@ -177,8 +177,6 @@ La ventaja de los ficheros **.tap** es que son **estándares**, y que se pueden 
 
 ## Grabando un programa BASIC en un fichero .tap
 
-🚧 DEBUG 🚧  
-
 Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog-01-bas.tap`. Para que el spectrum envíe los datos a la cinta, a través del **cable de audio**, se utiliza la instrucción `SAVE`, que se encuentra en la tecla `S`
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-S-save.svg)  
@@ -232,7 +230,9 @@ El botón de **RECORD** se queda pulsado, la cinta comienza a **moverse** y en l
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-12.png)  
 
-Desde el Spectrum pulsamos cualquier tecla. Empeiza la grabación. En los bordes veremos las típicas líneas características de la carga y grabación de programas en el Spectrum
+🚧 DEBUG 🚧  
+
+Desde el Spectrum pulsamos cualquier tecla. Empieza la grabación. En los bordes veremos las típicas líneas características de la carga y grabación de programas en el Spectrum
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-13.png)  
 
