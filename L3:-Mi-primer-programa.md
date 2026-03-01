@@ -162,6 +162,8 @@ Vamos a **grabar** nuestro primero programa en una cinta, con el nombre de `prog
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-S-save.svg)  
 
+En el ZX Spectrum escribimos esta instrucción: `SAVE "Prog01"`
+
 🚧 TODO 🚧  
 
 
