@@ -353,6 +353,20 @@ y pulsamos **ENTER**. La nueva línea queda modificada
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-07.png)  
 
+## Borrando una línea
+
+Para aprender a borrar líneas vamos a insertar primero una nueva línea, para luego borrarla. Escribimos: `35 REM Linea a borrar`. El programa nos queda así:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-08.png)  
+
+Para borrar la línea sólo hay que **esribir su número**:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-09.png)  
+
+y pulsar **ENTER**. Ahora ya no existe la línea 35
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-10.png)  
+
 🚧 TODO 🚧  
 
 
