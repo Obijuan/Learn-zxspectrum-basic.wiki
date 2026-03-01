@@ -195,6 +195,10 @@ Se nos abre un navegador de archivo donde vamos a directorio donde guardar el fi
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-08.png)  
 
+Nos aparece la nueva cinta creada. Pinchamos en **CLOSE**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-09.png)  
+
 🚧 TODO 🚧  
 
 
