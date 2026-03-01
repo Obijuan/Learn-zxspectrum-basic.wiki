@@ -434,7 +434,13 @@ Se genera el fichero `prog-05.tap` correctamente
 
 ## Carga del fichero .tap desde el emulador
 
-El último paso es cargar el fichero *.tap* en el emulador. Esto ya lo sabemos hacer
+El último paso es cargar el fichero *.tap* en el emulador, que ya lo sabemos hacer
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-08.png)  
+
+Ya tenemos el programa cargado. Lo ejecutamos para probarlo:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-09.png)  
 
 🚧 TODO 🚧  
 
