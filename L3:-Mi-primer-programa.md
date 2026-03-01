@@ -371,6 +371,9 @@ y pulsar **ENTER**. Ahora ya no existe la línea 35
 
 # Programando en BASIC desde el PC
 
+El flujo de trabajo más cómodo es sin duda **escribir** los programas desde el PC, y luego cargarlos en el emulador para su ejecución. Los programas en basic se escriben en un archivo de texto con extensión `.bas`, usando cualquier editor, como por ejemplo el **VSCODE**
+
+## Editando con el VSCODE
 
 🚧 TODO 🚧  
   * programa basic en modo texto
