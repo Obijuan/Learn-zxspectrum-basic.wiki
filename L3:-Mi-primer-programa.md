@@ -25,6 +25,7 @@
 * [Editando los programas](#editando-los-programas)  
   * [Editando los programas](#a%C3%B1adiendo-l%C3%ADneas)  
   * [Modificando una línea](#modificando-una-l%C3%ADnea)  
+  * [Borrando una línea](#borrando-una-l%C3%ADnea)  
 
 
 
