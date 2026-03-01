@@ -20,6 +20,7 @@
 * [Ficheros .tap: Imágenes de cinta](#ficheros-tap-im%C3%A1genes-de-cinta)  
   * [Grabando un programa basic en un fichero .tap](#grabando-un-programa-basic-en-un-fichero-tap)   
   * [Cargando un programa BASIC desde un fichero .tap](#cargando-un-programa-basic-desde-fichero-tap)  
+* [Ejemplo 2: Prog-02-bas: Líneas 10, 20 y 30](#ejemplo-2-prog-02-bas-l%C3%ADneas-10-20-y-30)  
 
 
 🚧 TODO 🚧  
