@@ -242,8 +242,6 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 
 ## Cargando un programa BASIC desde fichero .tap
 
-🚧 DEBUG 🚧  
-
 Ahora vamos a realizar el proceso inverso. Partimos de un ZX Spectrum recién **arrancado** y queremos cargar el programa BASIC que se encuentra en el fichero `Prog01-bas.tap`. La carga se realiza con la instrucción `LOAD` que se encuentra en la letra `J`:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/Tecla-J-load.svg)  
@@ -260,7 +258,9 @@ y pulsamos **ENTER**. La pantalla se pone en **blanco**. Pinchamos en el icono d
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-03.png)  
 
-Ahora seleccionamos el fichero a carga: `Prog01-bas.tap` y pichamos en **OPEN**
+🚧 DEBUG 🚧  
+
+Ahora seleccionamos el fichero a cargar: `Prog01-bas.tap` y pichamos en **OPEN**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-04.png)  
 
