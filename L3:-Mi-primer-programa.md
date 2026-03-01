@@ -219,6 +219,8 @@ Cuando termina el proceso veremos el mensaje de **OK** en la parte inferior, ind
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/save-14.png)  
 
+¡Hemos grabado nuestro programa en formato .tap! Ahora lo podemos abrir con cualquier emulador
+
 🚧 TODO 🚧  
 
 
