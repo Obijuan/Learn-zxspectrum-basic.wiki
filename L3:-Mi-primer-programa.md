@@ -368,12 +368,13 @@ y pulsar **ENTER**. Ahora ya no existe la línea 35
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-10.png)  
 
-🚧 TODO 🚧  
-
-
+# Programando en BASIC desde el PC
 
 🚧 TODO 🚧  
-* Programando en BASIC desde el PC:
+
+
+
+🚧 TODO 🚧  
   * programa basic en modo texto
   * convertir a .tap
   * Cargarlo en el emulador
