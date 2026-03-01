@@ -331,8 +331,6 @@ Observa que el **cursor vertical** se coloca en la nueva línea insertada
 
 # Editando los programas
 
-🚧 DEBUG 🚧  
-
 Vamos a aprender a modificar los programas, añadiendo nuevas instrucciones, borrando líneas y editando líneas ya existentes. Partimos del programa `Prog04-bas` de la sección anterior y vamos a modificarlo
 
 ## Añadiendo líneas
@@ -346,6 +344,8 @@ Pulsamos **ENTER**. Se añade la nueva línea:
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/edit-02.png)  
 
 ## Modificando una línea
+
+🚧 DEBUG 🚧  
 
 Supongamos que queremos modicar la **línea 5**, para cambiar el nombre del programa. Ahora es `Prog04-bas`. Pulsamos en la tecla de la flecha hacia arriba hasta situar el **cursor vertical** sobre la línea 5
 
