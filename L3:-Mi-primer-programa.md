@@ -254,6 +254,13 @@ Y se empieza a cargar el programa:
 
 Cuando termina vemos el nombre del programa en la parte superior y el mensaje de `0 OK, 0:1` en la parte inferior
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-07.png)  
+
+Si usamos el comando **LIST** vemos el listado del programa, para verificar que la carga se ha completado
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/load-08.png)  
+
+¡Ya hemos cargado nuestro primer programa!
 
 
 🚧 TODO 🚧  
