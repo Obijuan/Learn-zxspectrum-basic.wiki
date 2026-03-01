@@ -406,8 +406,13 @@ Copiamos el programa en la página:
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-03.png)  
 
-y pulsamos el botón de **.TAP**
+y pulsamos el botón de **.TAP**. Escribimos el nombre del programa (sin extensión) y pulsamos **OK**
 
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/PC-04.png)  
+
+El fichero se descarga: `prog-05.tap`
+
+### Conversión mediante la utilidad bas2tap
 
 🚧 TODO 🚧  
   * Cargarlo en el emulador
