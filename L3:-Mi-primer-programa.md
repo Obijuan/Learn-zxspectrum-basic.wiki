@@ -61,6 +61,12 @@ En el lenguaje BASIC este orden se indica escribiendo un **número** delante de 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-01.png)  
 
+Pulsamos **ENTER**. La instrucción CLS **NO SE EJECUTA**, sino que se **ALMACENA** y se muestra en la parte superior de la pantalla. Lo que vemos es un programa que consta de una única instrucción
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L3/prog-02.png)  
+
+En la izquierda vemos el **Número de línea**. A cotinuación el símbolo `>` que indica que es la **instrucción actual**. Es decir, es la última que se acaba de introducir. Es una **flecha** que nos permite señalar una instrucción concreta de nuestro programa. Y por último tenemos la instrucción **CLS**
+
 
 
 🚧 TODO 🚧  
