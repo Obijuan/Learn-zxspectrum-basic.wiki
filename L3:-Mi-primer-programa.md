@@ -2,8 +2,15 @@
 
 # L3: Mi primer programa
 
+* 🚧 DEBUG 🚧  
+
 * **Objetivos de la sesión**:   
-🚧 TODO 🚧  
+  * Crear un programa con pocas instrucciones
+  * Editar programas: añadir, quitar y editar instrucciones
+  * Ejecutar programas
+  * Grabar programas en cintas
+  * Leer programas de cintas
+  * Escribir programas en el PC y ejecutarlos en el emulador
 
 # Contenido
 
