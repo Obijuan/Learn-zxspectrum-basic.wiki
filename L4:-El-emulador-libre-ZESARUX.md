@@ -23,6 +23,10 @@ ZESARUX es el emulador que utilizamos para programar en ensamblador el ZX Spectr
 
 # Puesta en marcha de ZESARUX
 
+Primero lo vamos a instalar, y luego a configurar para tener un ZX SPECTRUM+
+
+## Instalación
+
 🚧 TODO 🚧  
 
 * Puesta en marcha
