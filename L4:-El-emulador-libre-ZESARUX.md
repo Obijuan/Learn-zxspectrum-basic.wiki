@@ -18,6 +18,8 @@ Este curso lo hemos empezado con el emulador **Retro Virtual Machine**, porque e
 
 Una vez que ya lo sabemos manejar, y tenemos confianza, es el momento de migrar a uno más avanzado: [ZESARUX](https://github.com/chernandezba/zesarux). Este emulador tiene una gran ventana: es software libre. Y por tanto pertenece al **Patrimonio Tecnológico de la Humanidad**
 
+ZESARUX es el emulador que utilizamos para programar en ensamblador el ZX Spectrum en este cuaderno técnico: [Libro: Ensamblador para ZX Spectrum](https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/Libro:-Ensamblador-para-ZX%E2%80%90Spectrum)  
+
 🚧 TODO 🚧  
 
 * Puesta en marcha
