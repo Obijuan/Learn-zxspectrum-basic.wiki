@@ -5,7 +5,7 @@ Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum, y algunas otras c
 ## Sesiones
 
 * [L1: Emulador para ZX Spectrum](https://github.com/Obijuan/Learn-zxspectrum-basic/wiki/L1:-Emulador-para-ZX%E2%80%90Spectrum)  
-  Puesta en marcha de nuestro primer emulador: el Retro Virtual Machine. Es muy sencillo de utilizar y visualmente muy estético
+  Puesta en marcha de nuestro primer emulador: el Retro Virtual Machine. Es muy sencillo de utilizar y visualmente muy estético. Aprenderemos a configurarlo y a poner en marcha una máquina virtual del ZX SPECTRUM+  
 
 🚧 TODO 🚧
 
