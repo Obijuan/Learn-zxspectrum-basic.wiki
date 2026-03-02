@@ -75,6 +75,10 @@ Los **TOOLTIPS** los dejamos también desactivados (opción por defecto). Pincha
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-06.png)  
 
+Los atajos de teclado los dejamos activados (opción por defecot). Pinchamos en **OK**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-07.png)  
+
 🚧 TODO 🚧  
 
 
