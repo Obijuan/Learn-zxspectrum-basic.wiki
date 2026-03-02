@@ -11,11 +11,14 @@
 
 # Introducción
 
-[ZESARUX](https://github.com/chernandezba/zesarux)  
+# Introducción
+
+Este curso lo hemos empezado con el emulador **Retro Virtual Machine**, porque es muy fácil de utilizar y es visualmente muy atractivo. Esto hace que la curva de aprendizaje sea muy baja: es muy fácil empezar a usarlo
+
+Una vez que ya lo sabemos manejar, y tenemos confianza, es el momento de migrar a uno más avanzado: [ZESARUX](https://github.com/chernandezba/zesarux). Este emulador tiene una gran ventana: es software libre. Y por tanto pertenece al **Patrimonio Tecnológico de la Humanidad**
 
 🚧 TODO 🚧  
 
-* https://github.com/chernandezba/zesarux
 * Puesta en marcha
 * El teclado
 * Cargando ficheros .tap
