@@ -28,6 +28,8 @@ Primero lo vamos a instalar, y luego a configurar para tener un ZX SPECTRUM+
 
 ## Instalación
 
+Para instalarlo nos vamos su página en Github: [ZESARUX en Github](https://github.com/chernandezba/zesarux)  
+
 🚧 TODO 🚧  
 
 * Puesta en marcha
