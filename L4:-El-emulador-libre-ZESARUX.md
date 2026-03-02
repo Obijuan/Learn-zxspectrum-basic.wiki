@@ -40,7 +40,11 @@ En la parte inferior encontramos los archivos para todas las plataformas. Selecc
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/install-03.png)  
 
-Descomprimimos el archivo en un **directorio temporal** y ejecutamos `sudo install.sh`
+Descomprimimos el archivo en un **directorio temporal** y ejecutamos `sudo ./install.sh`
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/install-04.png)  
+
+¡Ya está instalado!  
 
 🚧 TODO 🚧  
 
