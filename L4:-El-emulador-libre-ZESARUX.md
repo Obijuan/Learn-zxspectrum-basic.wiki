@@ -4,12 +4,12 @@
 # L4: El emulador libre ZESARUX
 
 * **Objetivos de la sesión**:  
+🚧 TODO 🚧  
 
 # Contenido
 
 * [Introducción](#introducci%C3%B3n)  
-
-# Introducción
+🚧 TODO 🚧  
 
 # Introducción
 
