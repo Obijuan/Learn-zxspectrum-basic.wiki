@@ -4,8 +4,18 @@ Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum
 
 🚧 TODO 🚧
 
-* El emulador ZESARUX  
+* Impresión en pantalla
+  - Imprimiendo mensajes
+  - Impresion en la misma linea: ;
+  - PAUSE: Mensajes con pausa
+  - Coordenadas de la pantalla: PRINT AT
+  - Atributos de la pantalla
+    - Borde
+    - Tinta
+    - Ejemplo: Modo oscuro
 * Calculadora
-* ROMs de juegos: https://worldofspectrum.org
-* L5: Jugando (o tal vez como anexo?)
-
+  - Variables numericas
+  - Variables alfanumericas
+  - Calculando expresiones
+* Anexo: Jugando!  
+  - ROMs de juegos: https://worldofspectrum.org  
