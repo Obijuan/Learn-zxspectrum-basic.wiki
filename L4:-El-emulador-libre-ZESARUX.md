@@ -91,13 +91,14 @@ Se nos abre la máquina por defecto: ZX Spectrum 48k. ¡Listos para trabajar!
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-10.png)  
 
-🚧 TODO 🚧  
-
-
+## Selección de la máquina: ZX Spectrum+
 
 🚧 TODO 🚧  
 
-* Puesta en marcha
+
+
+🚧 TODO 🚧  
+* Comandos de prueba
 * El teclado
 * Cargando ficheros .tap
 * Spectrum Next
