@@ -1,6 +1,10 @@
 # BASIC para ZX-SPECTRUM
 
-Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum
+Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum, y algunas otras cosas por el camino
+
+## Sesiones
+
+* [L1: Emulador para ZX Spectrum](https://github.com/Obijuan/Learn-zxspectrum-basic/wiki/L1:-Emulador-para-ZX%E2%80%90Spectrum)  
 
 🚧 TODO 🚧
 
