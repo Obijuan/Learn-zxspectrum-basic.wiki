@@ -12,6 +12,7 @@
 * [Puesta en marcha de ZESARUX](#puesta-en-marcha-de-zesarux)  
   * [Instalación](#instalaci%C3%B3n)  
   * [Arranque y configuración inicial](#arranque-y-configuraci%C3%B3n-inicial)  
+  * [Selección de la máquina: ZX Spectrum+](#selecci%C3%B3n-de-la-m%C3%A1quina-zx-spectrum)  
 
 🚧 TODO 🚧  
 
