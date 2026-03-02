@@ -10,6 +10,9 @@ Aprendiendo el lenguaje Basic del ordenador retro zx-spectrum, y algunas otras c
 * [L2: El teclado del ZX Spectrum](https://github.com/Obijuan/Learn-zxspectrum-basic/wiki/L2:-El-teclado-del-ZX-Spectrum)  
   Para escribir programas dentro del emulador, tenemos que dominar el teclado del ZX Spectrum+, que es peculiar. Practicaremos calculando expresiones y mostrando el resultado en la pantalla  
 
+* [L3: Mi primer programa](https://github.com/Obijuan/Learn-zxspectrum-basic/wiki/L3:-Mi-primer-programa)  
+  Ponemos en marcha nuestro primer programa en BASIC del ZX Spectrum, dentro del emulador. Aprenderemos comandos básicos para su ejecución, listado y modificación, así como grabarlo en cinta y recuperarlo de ella. Aprovecharemos para enseñar el flujo de trabajo desde el PC: Crear programas BASIC en modo texto desde el PC y cargarlos en el emulador, para agilizar la creación de programas
+
 🚧 TODO 🚧
 
 * Impresión en pantalla
