@@ -46,6 +46,8 @@ Descomprimimos el archivo en un **directorio temporal** y ejecutamos `sudo ./ins
 
 ¡Ya está instalado!  
 
+## Arranque y configuración inicial
+
 🚧 TODO 🚧  
 
 
