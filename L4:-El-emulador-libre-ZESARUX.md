@@ -79,6 +79,10 @@ Los atajos de teclado los dejamos activados (opción por defecot). Pinchamos en 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-07.png)  
 
+**NO** activamos el **ZX DESKTOP**. Esto lo podemos hacer en cualquier momento, así que lo dejamos deshabilitado (por defecto viene activado). Pinchamos en **OK**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-08.png)  
+
 🚧 TODO 🚧  
 
 
