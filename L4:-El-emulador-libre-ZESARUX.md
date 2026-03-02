@@ -59,6 +59,9 @@ Y se nos abre esta ventana, donde vemos el ZX Spectrum 48K. Automáticamente, co
 
 Yo selecciono Español (aunque Inglés estaría bien también). Pinchamos con el **Botón izquierdo** del ratón
 
+En esta siguiente opción no quitamos nada. Pulsamos **OK**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-03.png)  
 
 
 🚧 TODO 🚧  
