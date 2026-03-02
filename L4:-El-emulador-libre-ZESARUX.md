@@ -53,9 +53,13 @@ Abrimos un terminal y lanzamos el emulador con este comando: `zesarux`. Esto es 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-01.png)  
 
-Y se nos abre esta ventana:
+Y se nos abre esta ventana, donde vemos el ZX Spectrum 48K. Automáticamente, como es la primera vez, se nos abre una ventana para la configuración de **idioma**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-02.png)  
+
+Yo selecciono Español (aunque Inglés estaría bien también). Pinchamos con el **Botón izquierdo** del ratón
+
+
 
 🚧 TODO 🚧  
 
