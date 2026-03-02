@@ -20,6 +20,8 @@ Una vez que ya lo sabemos manejar, y tenemos confianza, es el momento de migrar 
 
 ZESARUX es el emulador que utilizamos para programar en ensamblador el ZX Spectrum en este cuaderno técnico: [Libro: Ensamblador para ZX Spectrum](https://github.com/Obijuan/Learn-zx-spectrum-asm/wiki/Libro:-Ensamblador-para-ZX%E2%80%90Spectrum)  
 
+# Puesta en marcha de ZESARUX
+
 🚧 TODO 🚧  
 
 * Puesta en marcha
