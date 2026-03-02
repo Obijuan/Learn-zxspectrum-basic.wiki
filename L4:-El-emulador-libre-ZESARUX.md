@@ -67,9 +67,13 @@ Ahora nos pregunta si queremos que se auto-grabe el estado de la máquina. Pinch
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-04.png)  
 
-La opción de los mensajes de ayuda **LOS DESHABILITAMOS**, y pinchamos en OK
+La opción de los mensajes de ayuda **LOS DESHABILITAMOS**, y pinchamos en **OK**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-05.png)  
+
+Los **TOOLTIPS** los dejamos también desactivados (opción por defecto). Pinchamos en **OK**
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-06.png)  
 
 🚧 TODO 🚧  
 
