@@ -83,6 +83,14 @@ Los atajos de teclado los dejamos activados (opción por defecot). Pinchamos en 
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-08.png)  
 
+Y ya por fin llegamos a la última pantalla, que nos informa que ya se ha terminado. Para cerrar la ventana pinchamos en la **X** de la esquina superior izquierda de la ventana
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-09.png)  
+
+Se nos abre la máquina por defecto: ZX Spectrum 48k. ¡Listos para trabajar!
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-10.png)  
+
 🚧 TODO 🚧  
 
 
