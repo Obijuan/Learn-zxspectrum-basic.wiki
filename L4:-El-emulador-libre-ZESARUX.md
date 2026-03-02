@@ -63,6 +63,9 @@ En esta siguiente opción no quitamos nada. Pulsamos **OK**
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-03.png)  
 
+Ahora nos pregunta si queremos que se auto-grabe el estado de la máquina. Pinchamos en **OK**
+
+!][(https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-04.png)  
 
 🚧 TODO 🚧  
 
