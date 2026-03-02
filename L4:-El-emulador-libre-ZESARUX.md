@@ -36,7 +36,7 @@ Pinchamos en **Releases** y bajamos hasta **ZEsarUX-12.1** que es la versión qu
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/install-02.png)  
 
-En la parte inferior encontramos los archivos para todas las plataformas. Seleccionamos el nuestro. En mi caso, como tengo **UBUNTU LINUX**, descargo: `ZEsarUX_linux-12.1-ubuntu22_x86_64.tar.gz`
+En la parte inferior encontramos los archivos para todas las plataformas. Seleccionamos el nuestro. En mi caso, como tengo **UBUNTU LINUX**, descargo: [ZEsarUX_linux-12.1-ubuntu22_x86_64.tar.gz](https://github.com/chernandezba/zesarux/releases/download/ZEsarUX-12.1/ZEsarUX_linux-12.1-ubuntu22_x86_64.tar.gz)  
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/install-03.png)  
 
@@ -44,7 +44,7 @@ Descomprimimos el archivo en un **directorio temporal** y ejecutamos `sudo insta
 
 🚧 TODO 🚧  
 
-https://github.com/chernandezba/zesarux/releases/download/ZEsarUX-12.1/ZEsarUX_linux-12.1-ubuntu22_x86_64.tar.gz
+
 
 🚧 TODO 🚧  
 
