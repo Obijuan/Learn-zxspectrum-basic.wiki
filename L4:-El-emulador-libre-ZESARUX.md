@@ -49,6 +49,14 @@ Descomprimimos el archivo en un **directorio temporal** y ejecutamos `sudo ./ins
 
 ## Arranque y configuración inicial
 
+Abrimos un terminal y lanzamos el emulador con este comando: `zesarux`. Esto es lo que aparece en el terminal:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-01.png)  
+
+Y se nos abre esta ventana:
+
+![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L4/config-02.png)  
+
 🚧 TODO 🚧  
 
 
