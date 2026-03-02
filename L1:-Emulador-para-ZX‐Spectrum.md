@@ -28,7 +28,7 @@
 
 Vamos a aprender el [lenguaje BASIC](https://es.wikipedia.org/wiki/BASIC) del ordenador retro [ZX-spectrum](https://es.wikipedia.org/wiki/Sinclair_ZX_Spectrum). Lo podemos hacer bien usando el propio ZX-Spectrum, si disponemos de uno, bien utilizando [ZX-Spectrum-Next](https://es.wikipedia.org/wiki/ZX_Spectrum_Next), que es una versión compatible, pero moderna o bien utilizando **un emulador**
 
-La opción más cómoda es esta última: utilizar un emulador. Hay muchos. Y todos muy buenos. El que he elegido para hacer este curso es el [Retro Virtual Machine](https://www.retrovirtualmachine.org/)  
+La opción más cómoda es esta última: utilizar un emulador. Hay muchos. Y todos muy buenos. El que he elegido para hacer este curso es el [Retro Virtual Machine](https://www.retrovirtualmachine.org/), por su simplicidad. Más adelante migraremos a uno Libre, el ZESARUX    
 
 ![](https://github.com/Obijuan/Learn-zxspectrum-basic/blob/main/wiki/L1/Intro-01.png)  
 
